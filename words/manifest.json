@@ -6,6 +6,7 @@
     { "id": "nature",    "name": "Nature",         "icon": "🌿", "path": "words/by-category/nature.yaml",    "type": "category" },
     { "id": "objects",   "name": "Objects",        "icon": "📦", "path": "words/by-category/objects.yaml",   "type": "category" },
     { "id": "cn-p1",     "name": "Grade 1 (CN)",   "icon": "📚", "path": "words/by-grade/cn-primary-1.yaml", "type": "grade" },
-    { "id": "cn-p2",     "name": "Grade 2 (CN)",   "icon": "📚", "path": "words/by-grade/cn-primary-2.yaml", "type": "grade" }
+    { "id": "cn-p2",     "name": "Grade 2 (CN)",   "icon": "📚", "path": "words/by-grade/cn-primary-2.yaml", "type": "grade" },
+    { "id": "sh-zhongkao-2026", "name": "上海中考词汇 2026", "icon": "📚", "path": "words/by-grade/worddrop_shanghai_zhongkao_2026.yaml", "type": "grade" }
   ]
 }
