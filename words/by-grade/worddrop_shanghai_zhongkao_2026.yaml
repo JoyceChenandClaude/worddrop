@@ -1,0 +1,6903 @@
+# 词库来自 Word Atlas (CC BY 4.0)，经 2012hyl/wordlight 整理，格式已改为 WordDrop
+meta:
+  id: sh-zhongkao-2026
+  name: 上海中考词汇 2026
+  icon: 📚
+  default_image_size: 200
+words:
+- word: ability
+  difficulty: 3
+  translations:
+    zh: n. 能力，才能
+- word: able
+  difficulty: 1
+  translations:
+    zh: adj. 能够；有能力的
+- word: about
+  difficulty: 2
+  translations:
+    zh: adv. 大约；到处，四处 prep. 关于
+- word: above
+  difficulty: 2
+  translations:
+    zh: prep. 在……上面
+- word: abroad
+  difficulty: 2
+  translations:
+    zh: adv. 到(在)国外
+- word: accept
+  difficulty: 2
+  translations:
+    zh: v. 接受
+- word: accident
+  difficulty: 3
+  translations:
+    zh: n. 事故，意外的事
+- word: accurate
+  difficulty: 3
+  translations:
+    zh: adj. 准确的
+- word: ache
+  difficulty: 1
+  translations:
+    zh: n. 疼；痛
+- word: achieve
+  difficulty: 3
+  translations:
+    zh: v. 达到，获得
+- word: across
+  difficulty: 2
+  translations:
+    zh: prep. 横过，穿过
+- word: act
+  difficulty: 1
+  translations:
+    zh: v. 表演，扮演(角色)；行动
+- word: active
+  difficulty: 2
+  translations:
+    zh: adj. 积极的；活跃的
+- word: activity
+  difficulty: 3
+  translations:
+    zh: n. 活动
+- word: actor
+  difficulty: 2
+  translations:
+    zh: n. 男演员
+- word: actress
+  difficulty: 3
+  translations:
+    zh: n. 女演员
+- word: actually
+  difficulty: 3
+  translations:
+    zh: adv. 实际上；现实地
+- word: add
+  difficulty: 1
+  translations:
+    zh: v. 添加，增加
+- word: addition
+  difficulty: 3
+  translations:
+    zh: n. 增加
+- word: address
+  difficulty: 3
+  translations:
+    zh: n. 地址
+- word: adult
+  difficulty: 2
+  translations:
+    zh: n. & adj. 成年人
+- word: advantage
+  difficulty: 3
+  translations:
+    zh: n. 有利条件；优势；优点
+- word: adventure
+  difficulty: 3
+  translations:
+    zh: n. 冒险；冒险经历；冒险精神
+- word: advertisement
+  difficulty: 3
+  translations:
+    zh: n. 广告
+- word: advice
+  difficulty: 2
+  translations:
+    zh: n. 忠告，劝告，建议
+- word: advise
+  difficulty: 2
+  translations:
+    zh: v. 劝告，建议
+- word: afford
+  difficulty: 2
+  translations:
+    zh: v. 负担得起，抽得出(时间)
+- word: afraid
+  difficulty: 2
+  translations:
+    zh: adj. 害怕的；担心的
+- word: after
+  difficulty: 2
+  translations:
+    zh: prep. 在……之后；在……后面 adv. 在后；后来 conj. 在……以后
+- word: afternoon
+  difficulty: 3
+  translations:
+    zh: n. 下午
+- word: again
+  difficulty: 2
+  translations:
+    zh: adv. 再一次；再，又
+- word: against
+  difficulty: 3
+  translations:
+    zh: prep. 对着；反对
+- word: age
+  difficulty: 1
+  translations:
+    zh: n. 年龄；时代
+- word: aged
+  difficulty: 1
+  translations:
+    zh: adj. 有……年岁的；上年龄的
+- word: ago
+  difficulty: 1
+  translations:
+    zh: adv. 以前
+- word: agree
+  difficulty: 2
+  translations:
+    zh: v. 同意；应允
+- word: ahead
+  difficulty: 2
+  translations:
+    zh: adv. 在前，向前
+- word: aim
+  difficulty: 1
+  translations:
+    zh: n. 目的；目标 v. 打算；瞄准
+- word: air
+  difficulty: 1
+  translations:
+    zh: n. 空气；大气
+- word: airline
+  difficulty: 3
+  translations:
+    zh: n. 航线
+- word: airport
+  difficulty: 3
+  translations:
+    zh: n. 机场
+- word: alarm
+  difficulty: 2
+  translations:
+    zh: n. 警报
+- word: alive
+  difficulty: 2
+  translations:
+    zh: adj. 活着的，存在的
+- word: all
+  difficulty: 1
+  translations:
+    zh: adj. 全(部)；总；整 adv. 全部地 pron. 全部；全体人员 n. 全部；全体人员
+- word: allow
+  difficulty: 2
+  translations:
+    zh: v. 允许，准许
+- word: almost
+  difficulty: 2
+  translations:
+    zh: adv. 几乎，差不多
+- word: alone
+  difficulty: 2
+  translations:
+    zh: adj. 单独的 adv. 单独地
+- word: along
+  difficulty: 2
+  translations:
+    zh: prep. 沿着；顺着 adv. 向前；和……一起；一同
+- word: already
+  difficulty: 3
+  translations:
+    zh: adv. 已经
+- word: also
+  difficulty: 1
+  translations:
+    zh: adv. 也
+- word: although
+  difficulty: 3
+  translations:
+    zh: conj. 虽然，尽管
+- word: though
+  difficulty: 2
+  translations:
+    zh: conj. 虽然；不过
+- word: altogether
+  difficulty: 3
+  translations:
+    zh: adv. 总共；全部地
+- word: always
+  difficulty: 2
+  translations:
+    zh: adv. 总是；一直；永远
+- word: amazing
+  difficulty: 3
+  translations:
+    zh: adj. 令人惊讶的；令人赞叹的
+- word: ambition
+  difficulty: 3
+  translations:
+    zh: n. 雄心；野心
+- word: among
+  difficulty: 2
+  translations:
+    zh: prep. 在……中间；在(三个以上)之间
+- word: amount
+  difficulty: 2
+  translations:
+    zh: n. 数量，总数
+- word: amusement
+  difficulty: 3
+  translations:
+    zh: n. 娱乐；消遣；娱乐活动
+- word: amusing
+  difficulty: 3
+  translations:
+    zh: adj. 引起乐趣的
+- word: ancient
+  difficulty: 3
+  translations:
+    zh: adj. 古代的，古老的
+- word: and
+  difficulty: 1
+  translations:
+    zh: conj. 和；又；而
+- word: angrily
+  difficulty: 3
+  translations:
+    zh: adv. 生气地；愤怒地
+- word: angry
+  difficulty: 2
+  translations:
+    zh: adj. 生气的，愤怒的
+- word: animal
+  difficulty: 2
+  translations:
+    zh: n. 动物
+- word: another
+  difficulty: 3
+  translations:
+    zh: adj. 再一；另一；别的；不同的 pron. 另一个
+- word: answer
+  difficulty: 2
+  translations:
+    zh: n. 回答；答复；答案；回(信) v. 回答；答复；回(信)
+- word: any
+  difficulty: 1
+  translations:
+    zh: adj. (用于疑问句、否定句、条件句)一些，什么；任何的，任一的 pron. (无论)哪一个；(无论)哪些
+- word: anybody
+  difficulty: 3
+  translations:
+    zh: pron. 任何人
+- word: anyone
+  difficulty: 2
+  translations:
+    zh: pron. 任何人
+- word: anything
+  difficulty: 3
+  translations:
+    zh: pron. 什么事(物)；任何事(物)
+- word: anywhere
+  difficulty: 3
+  translations:
+    zh: adv. 任何地方
+- word: apologize
+  difficulty: 3
+  translations:
+    zh: vi. 道歉
+- word: appear
+  difficulty: 2
+  translations:
+    zh: v. 出现
+- word: apple
+  difficulty: 2
+  translations:
+    zh: n. 苹果
+- word: apply
+  difficulty: 2
+  translations:
+    zh: v. 申请；应用
+- word: area
+  difficulty: 1
+  translations:
+    zh: n. 面积；范围；地区
+- word: argue
+  difficulty: 2
+  translations:
+    zh: v. 争吵，争论
+- word: arm
+  difficulty: 1
+  translations:
+    zh: n. 手臂
+- word: army
+  difficulty: 1
+  translations:
+    zh: n. 军队
+- word: around
+  difficulty: 2
+  translations:
+    zh: adv. 在周围；环绕 prep. 在……周围
+- word: arrange
+  difficulty: 3
+  translations:
+    zh: v. 安排；布置
+- word: arrival
+  difficulty: 3
+  translations:
+    zh: n. 到达
+- word: arrive
+  difficulty: 2
+  translations:
+    zh: v. 到达；达到
+- word: art
+  difficulty: 1
+  translations:
+    zh: n. 艺术
+- word: article
+  difficulty: 3
+  translations:
+    zh: n. 文章
+- word: artist
+  difficulty: 2
+  translations:
+    zh: n. 艺术家；画家
+- word: as
+  difficulty: 1
+  translations:
+    zh: conj. 像……一样；如同；因为；当……时 prep. 作为，当作；当……时 adv. 同样地
+- word: ask
+  difficulty: 1
+  translations:
+    zh: v. 问，询问；请求，要求
+- word: assistant
+  difficulty: 3
+  translations:
+    zh: n. 助手，助理
+- word: at
+  difficulty: 1
+  translations:
+    zh: prep. 在(几点钟)；在(某处)；(表示动作的目标和方向)
+- word: attack
+  difficulty: 2
+  translations:
+    zh: v. 进攻，袭击
+- word: attend
+  difficulty: 2
+  translations:
+    zh: v. 出席，参加
+- word: attention
+  difficulty: 3
+  translations:
+    zh: n. 注意，关心
+- word: attitude
+  difficulty: 3
+  translations:
+    zh: n. 态度
+- word: attract
+  difficulty: 3
+  translations:
+    zh: v. 吸引；引起
+- word: attractive
+  difficulty: 3
+  translations:
+    zh: adj. 有吸引力的
+- word: audience
+  difficulty: 3
+  translations:
+    zh: n. 观众；听众
+- word: aunt
+  difficulty: 1
+  translations:
+    zh: n. 姑；姨；伯母；舅母；婶
+- word: automatic
+  difficulty: 3
+  translations:
+    zh: adj. 自动的
+- word: autumn
+  difficulty: 2
+  translations:
+    zh: n. 秋天，秋季
+- word: available
+  difficulty: 3
+  translations:
+    zh: adj. 可用的；可得到的
+- word: average
+  difficulty: 3
+  translations:
+    zh: adj. 平均的；普通的 n. 平均数
+- word: avoid
+  difficulty: 2
+  translations:
+    zh: v. 避免；避开
+- word: award
+  difficulty: 2
+  translations:
+    zh: n. 奖品，奖励 v. 授予
+- word: away
+  difficulty: 1
+  translations:
+    zh: adv. 离开；远离
+- word: awful
+  difficulty: 2
+  translations:
+    zh: adj. 可怕的
+- word: baby
+  difficulty: 1
+  translations:
+    zh: n. 婴儿
+- word: back
+  difficulty: 1
+  translations:
+    zh: adv. 回(原处)；向后 n. 背后，后部；背
+- word: background
+  difficulty: 3
+  translations:
+    zh: n. 背景
+- word: bad
+  difficulty: 1
+  translations:
+    zh: adj. 坏的；有害的，不利的；(比较级 worse，最高级 worst)糟糕，可惜；严重的
+- word: bag
+  difficulty: 1
+  translations:
+    zh: n. 书包；提包；袋子
+- word: bakery
+  difficulty: 2
+  translations:
+    zh: n. 面包店
+- word: balance
+  difficulty: 3
+  translations:
+    zh: n. 平衡
+- word: ball
+  difficulty: 1
+  translations:
+    zh: n. 球
+- word: balloon
+  difficulty: 3
+  translations:
+    zh: n. 气球
+- word: banana
+  difficulty: 2
+  translations:
+    zh: n. 香蕉
+- word: bank
+  difficulty: 1
+  translations:
+    zh: n. 银行
+- word: bar
+  difficulty: 1
+  translations:
+    zh: n. 酒吧
+- word: base
+  difficulty: 1
+  translations:
+    zh: n. 根据地，基地；基础
+- word: basic
+  difficulty: 2
+  translations:
+    zh: adj. 基本的；基础的
+- word: basket
+  difficulty: 2
+  translations:
+    zh: n. 篮子
+- word: basketball
+  difficulty: 3
+  translations:
+    zh: n. 篮球
+- word: bath
+  difficulty: 1
+  translations:
+    zh: n. 洗澡
+- word: bathroom
+  difficulty: 3
+  translations:
+    zh: n. 浴室；盥洗室；厕所
+- word: battery
+  difficulty: 3
+  translations:
+    zh: n. 电池，蓄电池
+- word: battle
+  difficulty: 2
+  translations:
+    zh: n. 战斗；战役
+- word: be
+  difficulty: 1
+  translations:
+    zh: v. 是；成为(原形，其人称和时态形式有 am, is, are, was, were,being, been)
+- word: beach
+  difficulty: 2
+  translations:
+    zh: n. 海滨，海滩
+- word: bear
+  difficulty: 1
+  translations:
+    zh: n. 熊
+- word: beat
+  difficulty: 1
+  translations:
+    zh: v. 敲打；跳动；打赢 (beat, beaten)
+- word: beautiful
+  difficulty: 3
+  translations:
+    zh: adj. 美丽的
+- word: beautifully
+  difficulty: 3
+  translations:
+    zh: adv. 优美地
+- word: beauty
+  difficulty: 2
+  translations:
+    zh: n. 美
+- word: because
+  difficulty: 3
+  translations:
+    zh: conj. 因为
+- word: become
+  difficulty: 2
+  translations:
+    zh: v. 变得；成为 (became, become)
+- word: bed
+  difficulty: 1
+  translations:
+    zh: n. 床
+- word: bedroom
+  difficulty: 3
+  translations:
+    zh: n. 卧室
+- word: beef
+  difficulty: 1
+  translations:
+    zh: n. 牛肉
+- word: before
+  difficulty: 2
+  translations:
+    zh: prep. 在……以前；在……前面 adv. 以前 conj. 在……之前
+- word: beg
+  difficulty: 1
+  translations:
+    zh: v. 请求，乞求，乞讨
+- word: begin
+  difficulty: 2
+  translations:
+    zh: v. 开始，着手 (began, begun)
+- word: beginning
+  difficulty: 3
+  translations:
+    zh: n. 开始；开端
+- word: behavior
+  difficulty: 3
+  translations:
+    zh: n. 行为，举止
+- word: behind
+  difficulty: 2
+  translations:
+    zh: prep. 在……后面 adv. 在后面；向后
+- word: being
+  difficulty: 2
+  translations:
+    zh: n. 生物；人
+- word: believe
+  difficulty: 3
+  translations:
+    zh: v. 相信，认为
+- word: bell
+  difficulty: 1
+  translations:
+    zh: n. 钟，铃
+- word: belong
+  difficulty: 2
+  translations:
+    zh: v. 属；附属
+- word: below
+  difficulty: 2
+  translations:
+    zh: prep. 在……下面
+- word: belt
+  difficulty: 1
+  translations:
+    zh: n. (皮)带；带子
+- word: beside
+  difficulty: 2
+  translations:
+    zh: prep. 在……旁边；靠近
+- word: besides
+  difficulty: 3
+  translations:
+    zh: prep. 除……以外(还有) adv. 还有，此外
+- word: best
+  difficulty: 1
+  translations:
+    zh: adj. & adv. 最好的；最好地，最 (good, well 的最高级) n. 最好的(人或物)
+- word: better
+  difficulty: 2
+  translations:
+    zh: adj. & adv. 较好的，更好的；更好地 (good, well 的比较级) n. 较好的事物；较优者
+- word: between
+  difficulty: 3
+  translations:
+    zh: prep. 在(两者)之间；在……中间
+- word: bicycle
+  difficulty: 3
+  translations:
+    zh: n. 自行车
+- word: bike
+  difficulty: 1
+  translations:
+    zh: n. 自行车
+- word: big
+  difficulty: 1
+  translations:
+    zh: adj. 大的
+- word: bill
+  difficulty: 1
+  translations:
+    zh: n. 账单；钞票，纸币
+- word: bin
+  difficulty: 1
+  translations:
+    zh: n. 箱子；垃圾箱
+- word: bird
+  difficulty: 1
+  translations:
+    zh: n. 鸟
+- word: birthday
+  difficulty: 3
+  translations:
+    zh: n. 生日
+- word: biscuit
+  difficulty: 3
+  translations:
+    zh: n. 饼干
+- word: bit
+  difficulty: 1
+  translations:
+    zh: n. 一点；一些；少量的
+- word: bite
+  difficulty: 1
+  translations:
+    zh: v. 咬；叮 (bit, bitten)
+- word: black
+  difficulty: 2
+  translations:
+    zh: n. 黑色 adj. 黑色的
+- word: blackboard
+  difficulty: 3
+  translations:
+    zh: n. 黑板
+- word: blanket
+  difficulty: 3
+  translations:
+    zh: n. 毯子
+- word: blind
+  difficulty: 2
+  translations:
+    zh: adj. 瞎的 n. 盲人
+- word: block
+  difficulty: 2
+  translations:
+    zh: n. 一排房屋；街区(街道中间的区域)；大块 v. 阻止
+- word: blood
+  difficulty: 2
+  translations:
+    zh: n. 血，血液
+- word: blow
+  difficulty: 1
+  translations:
+    zh: v. 吹；刮风；吹气 (blew, blown)
+- word: blue
+  difficulty: 1
+  translations:
+    zh: n. 蓝色 adj. 蓝色的
+- word: board
+  difficulty: 2
+  translations:
+    zh: n. 板；木板 v. 登，上(船、火车、飞机等)
+- word: boat
+  difficulty: 1
+  translations:
+    zh: n. 小船，小舟 v. 划船(游玩)
+- word: body
+  difficulty: 1
+  translations:
+    zh: n. 身体
+- word: boil
+  difficulty: 1
+  translations:
+    zh: v. 沸腾；煮
+- word: book
+  difficulty: 1
+  translations:
+    zh: n. 书；本子 v. 预订，订(房间、车票、座位等)
+- word: bored
+  difficulty: 2
+  translations:
+    zh: adj. 感到乏味的；厌倦的
+- word: boring
+  difficulty: 2
+  translations:
+    zh: adj. 乏味的；无聊的；令人厌烦的
+- word: born
+  difficulty: 1
+  translations:
+    zh: v. 出生（bear 的过去分词）
+- word: borrow
+  difficulty: 2
+  translations:
+    zh: v. (向别人)借用；借
+- word: both
+  difficulty: 1
+  translations:
+    zh: pron. 两者(都)；双方(都) adj. (两)……都；双 adv. 两个都
+- word: bottle
+  difficulty: 2
+  translations:
+    zh: n. 瓶子
+- word: bottom
+  difficulty: 2
+  translations:
+    zh: n. 底部
+- word: bowl
+  difficulty: 1
+  translations:
+    zh: n. 碗
+- word: box
+  difficulty: 1
+  translations:
+    zh: n. 盒子；箱子
+- word: boy
+  difficulty: 1
+  translations:
+    zh: n. 男孩
+- word: brain
+  difficulty: 2
+  translations:
+    zh: n. 脑
+- word: brave
+  difficulty: 2
+  translations:
+    zh: adj. 勇敢的
+- word: bread
+  difficulty: 2
+  translations:
+    zh: n. 面包
+- word: break
+  difficulty: 2
+  translations:
+    zh: v. 打破(断，碎)；损坏 (broke, broken) n. 休息；间隙
+- word: breakfast
+  difficulty: 3
+  translations:
+    zh: n. 早餐
+- word: breath
+  difficulty: 2
+  translations:
+    zh: n. 呼吸， 一口气；气息
+- word: breathe
+  difficulty: 3
+  translations:
+    zh: v. 呼吸
+- word: bridge
+  difficulty: 2
+  translations:
+    zh: n. 桥
+- word: bright
+  difficulty: 2
+  translations:
+    zh: adj. 明亮的；聪明的；灿烂的
+- word: bring
+  difficulty: 2
+  translations:
+    zh: v. 拿来，带来 (brought, brought)
+- word: broadcast
+  difficulty: 3
+  translations:
+    zh: n. 广播节目
+- word: brother
+  difficulty: 3
+  translations:
+    zh: n. 兄；弟
+- word: brown
+  difficulty: 2
+  translations:
+    zh: n. 褐色，棕色 adj. 褐色的，棕色的
+- word: brush
+  difficulty: 2
+  translations:
+    zh: v. 刷；擦 n. 刷子
+- word: build
+  difficulty: 2
+  translations:
+    zh: v. 建筑；建造 (built, built)
+- word: building
+  difficulty: 3
+  translations:
+    zh: n. 建筑物，大楼
+- word: bund
+  difficulty: 1
+  translations:
+    zh: n. 外滩 (the Bund)
+- word: burn
+  difficulty: 1
+  translations:
+    zh: v. 燃烧；着火；使烧焦 (burned, burned 或 burnt, burnt)
+- word: bus
+  difficulty: 1
+  translations:
+    zh: n. 公共汽车
+- word: business
+  difficulty: 3
+  translations:
+    zh: n. 生意；事业；商业
+- word: businessman
+  difficulty: 3
+  translations:
+    zh: n. 商人
+- word: busy
+  difficulty: 1
+  translations:
+    zh: adj. 忙(碌)的
+- word: but
+  difficulty: 1
+  translations:
+    zh: conj. 但是
+- word: butter
+  difficulty: 2
+  translations:
+    zh: n. 黄油，奶油
+- word: butterfly
+  difficulty: 3
+  translations:
+    zh: n. 蝴蝶
+- word: button
+  difficulty: 2
+  translations:
+    zh: n. 纽扣；(电铃等的)按钮
+- word: buy
+  difficulty: 1
+  translations:
+    zh: v. 买 (bought, bought)
+- word: by
+  difficulty: 1
+  translations:
+    zh: prep. 靠近，在……旁边；在……时间；不迟于；(用于被动语态)被；(表示手段、方法)用；由；(用交通工具等)乘(车)
+- word: bye
+  difficulty: 1
+  translations:
+    zh: int. 再见
+- word: cabbage
+  difficulty: 3
+  translations:
+    zh: n. 卷心菜
+- word: cake
+  difficulty: 1
+  translations:
+    zh: n. 蛋糕，糕点；饼
+- word: call
+  difficulty: 1
+  translations:
+    zh: v. 打电话给……；称呼；取名；呼唤；喊；叫 n. 喊；叫；电话；通话
+- word: calm
+  difficulty: 1
+  translations:
+    zh: adj. 镇静的；沉着的 v. 使平静，安静
+- word: camera
+  difficulty: 2
+  translations:
+    zh: n. 照相机
+- word: camp
+  difficulty: 1
+  translations:
+    zh: n. (夏令)营；野营
+- word: can
+  difficulty: 1
+  translations:
+    zh: modal v. 能；会；可以 n. 罐头（美）
+- word: cancel
+  difficulty: 2
+  translations:
+    zh: v. 取消
+- word: capital
+  difficulty: 3
+  translations:
+    zh: n. 首都
+- word: captain
+  difficulty: 3
+  translations:
+    zh: n. 船长，队长
+- word: car
+  difficulty: 1
+  translations:
+    zh: n. 小汽车
+- word: card
+  difficulty: 1
+  translations:
+    zh: n. 卡片
+- word: care
+  difficulty: 1
+  translations:
+    zh: n. 照料，保护；小心 v. 介意；在乎；关心
+- word: careful
+  difficulty: 3
+  translations:
+    zh: adj. 小心的；仔细的
+- word: carefully
+  difficulty: 3
+  translations:
+    zh: adv. 小心地；仔细地
+- word: careless
+  difficulty: 3
+  translations:
+    zh: adj. 粗心的
+- word: carrot
+  difficulty: 2
+  translations:
+    zh: n. 胡萝卜
+- word: carry
+  difficulty: 2
+  translations:
+    zh: v. 拿，搬，提，抬，背，抱，携带，运送等
+- word: cartoon
+  difficulty: 3
+  translations:
+    zh: n. 动画片；卡通；漫画
+- word: case
+  difficulty: 1
+  translations:
+    zh: n. 情况；案件；箱；盒
+- word: cat
+  difficulty: 1
+  translations:
+    zh: n. 猫
+- word: catch
+  difficulty: 2
+  translations:
+    zh: v. 接住；捉住；赶上(车辆等)；染上(疾病)；(caught, caught)弄清楚；领会；理解
+- word: cause
+  difficulty: 2
+  translations:
+    zh: n. 原因，起因 v. 促使，引起，使发生
+- word: cave
+  difficulty: 1
+  translations:
+    zh: n. 洞，穴；地窖
+- word: celebrate
+  difficulty: 3
+  translations:
+    zh: v. 庆祝
+- word: cent
+  difficulty: 1
+  translations:
+    zh: n. 美分(100 cents = 1 dollar)
+- word: centre
+  difficulty: 2
+  translations:
+    zh: n. 中心，中央 (美 center)
+- word: century
+  difficulty: 3
+  translations:
+    zh: n. 世纪，百年
+- word: certainly
+  difficulty: 3
+  translations:
+    zh: adv. 当然，是的；一定，无疑
+- word: chain
+  difficulty: 2
+  translations:
+    zh: n. 链；链条，连锁店
+- word: chair
+  difficulty: 2
+  translations:
+    zh: n. 椅子
+- word: challenge
+  difficulty: 3
+  translations:
+    zh: n. & v. 挑战, 质疑
+- word: chance
+  difficulty: 2
+  translations:
+    zh: n. 机会
+- word: change
+  difficulty: 2
+  translations:
+    zh: v. 改变，变化；更换；兑换(零钱) n. 零钱；找头；变化
+- word: changeable
+  difficulty: 3
+  translations:
+    zh: adj. 易变的，变化无常的
+- word: channel
+  difficulty: 3
+  translations:
+    zh: n. (电视)频道
+- word: character
+  difficulty: 3
+  translations:
+    zh: n. 性格，特性；特征，特点；角色
+- word: charge
+  difficulty: 2
+  translations:
+    zh: n. 主管；掌管
+- word: charity
+  difficulty: 3
+  translations:
+    zh: n. 慈善
+- word: chat
+  difficulty: 1
+  translations:
+    zh: n. & v. 聊天，闲谈
+- word: cheap
+  difficulty: 2
+  translations:
+    zh: adj. 便宜的
+- word: check
+  difficulty: 2
+  translations:
+    zh: n. 检查；批改；支票 v. 核对；检查
+- word: cheer
+  difficulty: 2
+  translations:
+    zh: n. & v. 欢呼；喝彩
+- word: cheese
+  difficulty: 2
+  translations:
+    zh: n. 奶酪
+- word: chemical
+  difficulty: 3
+  translations:
+    zh: n. 化学品；化学物质 adj. 化学的
+- word: chemistry
+  difficulty: 3
+  translations:
+    zh: n. 化学
+- word: chess
+  difficulty: 2
+  translations:
+    zh: n. 棋
+- word: chicken
+  difficulty: 3
+  translations:
+    zh: n. 鸡；鸡肉
+- word: chief
+  difficulty: 2
+  translations:
+    zh: adj. 主要的；首要的 n. 领导，头
+- word: child
+  difficulty: 2
+  translations:
+    zh: n. 孩子，儿童 (复 children)
+- word: childhood
+  difficulty: 3
+  translations:
+    zh: n. 幼年时代，童年
+- word: china
+  difficulty: 2
+  translations:
+    zh: n. 瓷器
+- word: chocolate
+  difficulty: 3
+  translations:
+    zh: n. 巧克力
+- word: choice
+  difficulty: 2
+  translations:
+    zh: n. 选择
+- word: choose
+  difficulty: 2
+  translations:
+    zh: v. 选择 (chose, chosen)
+- word: chopstick
+  difficulty: 3
+  translations:
+    zh: n. 筷子
+- word: christmas
+  difficulty: 3
+  translations:
+    zh: n. 圣诞节
+- word: church
+  difficulty: 2
+  translations:
+    zh: n. 教堂
+- word: cinema
+  difficulty: 2
+  translations:
+    zh: n. 电影院；电影
+- word: circle
+  difficulty: 2
+  translations:
+    zh: n. 圆圈 v. 将……圈起来
+- word: citizen
+  difficulty: 3
+  translations:
+    zh: n. 公民；居民；市民
+- word: city
+  difficulty: 1
+  translations:
+    zh: n. 城市
+- word: class
+  difficulty: 2
+  translations:
+    zh: n. (学校里的)班级；课；等级
+- word: classmate
+  difficulty: 3
+  translations:
+    zh: n. 同班同学
+- word: classroom
+  difficulty: 3
+  translations:
+    zh: n. 教室
+- word: clean
+  difficulty: 2
+  translations:
+    zh: v. 弄干净；打扫 adj. 清洁的，干净的
+- word: clear
+  difficulty: 2
+  translations:
+    zh: adj. 清晰的；明亮的；清楚的 v. 清除；清扫
+- word: clearly
+  difficulty: 3
+  translations:
+    zh: adv. 清晰地，明亮地；清楚地
+- word: clerk
+  difficulty: 2
+  translations:
+    zh: n. 职员，办事员
+- word: clever
+  difficulty: 2
+  translations:
+    zh: adj. 聪明的
+- word: click
+  difficulty: 2
+  translations:
+    zh: n. & v. （鼠标）点击
+- word: climb
+  difficulty: 2
+  translations:
+    zh: v. 爬，攀登
+- word: clinic
+  difficulty: 2
+  translations:
+    zh: n. 诊所，医务室
+- word: clock
+  difficulty: 2
+  translations:
+    zh: n. 钟
+- word: close
+  difficulty: 2
+  translations:
+    zh: v. 关，关闭 adj. 亲密的；近，靠近 adv. 近，靠近
+- word: clothes
+  difficulty: 3
+  translations:
+    zh: n. 衣服
+- word: cloud
+  difficulty: 2
+  translations:
+    zh: n. 云
+- word: cloudy
+  difficulty: 2
+  translations:
+    zh: adj. 多云的；阴天的
+- word: club
+  difficulty: 1
+  translations:
+    zh: n. 俱乐部
+- word: coat
+  difficulty: 1
+  translations:
+    zh: n. 外套；上衣
+- word: coffee
+  difficulty: 2
+  translations:
+    zh: n. 咖啡
+- word: coin
+  difficulty: 1
+  translations:
+    zh: n. 硬币
+- word: cold
+  difficulty: 1
+  translations:
+    zh: adj. 冷的，寒冷的 n. 寒冷；感冒，伤风
+- word: collect
+  difficulty: 3
+  translations:
+    zh: v. 收集，采集
+- word: collection
+  difficulty: 3
+  translations:
+    zh: n. 收集
+- word: college
+  difficulty: 3
+  translations:
+    zh: n. 学院
+- word: colour
+  difficulty: 2
+  translations:
+    zh: n. 颜色 (美 color) v. 涂色
+- word: come
+  difficulty: 1
+  translations:
+    zh: v. 来，来到 (came, come)
+- word: comfortable
+  difficulty: 3
+  translations:
+    zh: adj. 舒服的
+- word: common
+  difficulty: 2
+  translations:
+    zh: adj. 普通的，一般的；共有的
+- word: communicate
+  difficulty: 3
+  translations:
+    zh: v. 交流；交际；传达(感情、信息等)
+- word: community
+  difficulty: 3
+  translations:
+    zh: n. 社区
+- word: company
+  difficulty: 3
+  translations:
+    zh: n. 公司
+- word: compare
+  difficulty: 3
+  translations:
+    zh: v. 比较，对照
+- word: competition
+  difficulty: 3
+  translations:
+    zh: n. 比赛，竞赛
+- word: complain
+  difficulty: 3
+  translations:
+    zh: v. 抱怨；投诉
+- word: complete
+  difficulty: 3
+  translations:
+    zh: adj. 完成的，完整的，完全的 v. 完成，结束
+- word: completely
+  difficulty: 3
+  translations:
+    zh: adv. 完全地，完整地
+- word: computer
+  difficulty: 3
+  translations:
+    zh: n. 电脑
+- word: concert
+  difficulty: 3
+  translations:
+    zh: n. 音乐会；演奏会
+- word: conclusion
+  difficulty: 3
+  translations:
+    zh: n. 结论；结束，结局
+- word: conference
+  difficulty: 3
+  translations:
+    zh: n. (正式的)会议；讨论会
+- word: confidence
+  difficulty: 3
+  translations:
+    zh: n. 自信心；信任
+- word: confident
+  difficulty: 3
+  translations:
+    zh: adj. 自信的
+- word: confuse
+  difficulty: 3
+  translations:
+    zh: v. 使困惑，扰乱；分不清
+- word: congratulation
+  difficulty: 3
+  translations:
+    zh: n. 祝贺
+- word: connect
+  difficulty: 3
+  translations:
+    zh: v. 连接，把……联系起来
+- word: consider
+  difficulty: 3
+  translations:
+    zh: v. 考虑
+- word: consist
+  difficulty: 3
+  translations:
+    zh: v. 包含；组成，构成
+- word: contact
+  difficulty: 3
+  translations:
+    zh: n. 接触；联系 v. 与……来往，联系
+- word: contest
+  difficulty: 3
+  translations:
+    zh: n. 竞赛
+- word: continue
+  difficulty: 3
+  translations:
+    zh: v. 继续
+- word: control
+  difficulty: 3
+  translations:
+    zh: v. & n. 控制
+- word: convenient
+  difficulty: 3
+  translations:
+    zh: adj. 便利的，方便的
+- word: conversation
+  difficulty: 3
+  translations:
+    zh: n. 会话；谈话
+- word: cook
+  difficulty: 1
+  translations:
+    zh: n. 厨师，炊事员 v. 烹调，做饭
+- word: cool
+  difficulty: 1
+  translations:
+    zh: adj. 凉的，凉爽的；酷
+- word: copy
+  difficulty: 1
+  translations:
+    zh: n. 抄本，副本；一本(份，册……) v. 抄写；复印；(计算机用语)拷(备份)；模仿
+- word: corner
+  difficulty: 2
+  translations:
+    zh: n. 角；角落；拐角
+- word: correct
+  difficulty: 3
+  translations:
+    zh: adj. 正确的，对的；恰当的 v. 改正；纠正
+- word: correctly
+  difficulty: 3
+  translations:
+    zh: adv. 正确地
+- word: cost
+  difficulty: 1
+  translations:
+    zh: v. 值(多少钱)；花费 (cost, cost)
+- word: cotton
+  difficulty: 2
+  translations:
+    zh: n. 棉花
+- word: cough
+  difficulty: 2
+  translations:
+    zh: n. & v. 咳嗽
+- word: count
+  difficulty: 2
+  translations:
+    zh: v. 数
+- word: country
+  difficulty: 3
+  translations:
+    zh: n. 国家；农村；乡下
+- word: couple
+  difficulty: 2
+  translations:
+    zh: n. 夫妇；一对；一双；一副
+- word: course
+  difficulty: 2
+  translations:
+    zh: n. 过程；经过；课程
+- word: cousin
+  difficulty: 2
+  translations:
+    zh: n. 堂(表)兄弟，堂(表)姐妹
+- word: cover
+  difficulty: 2
+  translations:
+    zh: v. 覆盖；遮盖；掩盖 n. 盖子；罩；封面
+- word: crazy
+  difficulty: 2
+  translations:
+    zh: adj. 疯狂的
+- word: cream
+  difficulty: 2
+  translations:
+    zh: n. 奶油，乳脂
+- word: create
+  difficulty: 2
+  translations:
+    zh: v. 创造；造成
+- word: creative
+  difficulty: 3
+  translations:
+    zh: adj. 创造性的，有创意的
+- word: cross
+  difficulty: 2
+  translations:
+    zh: n. 十字形的东西 v. 越过；穿过
+- word: crowd
+  difficulty: 2
+  translations:
+    zh: n. 人群
+- word: crowded
+  difficulty: 3
+  translations:
+    zh: adj. 拥挤的
+- word: cry
+  difficulty: 1
+  translations:
+    zh: v. 喊叫；哭 n. 叫喊；哭声
+- word: culture
+  difficulty: 3
+  translations:
+    zh: n. 文化
+- word: cup
+  difficulty: 1
+  translations:
+    zh: n. 茶杯，杯子
+- word: custom
+  difficulty: 2
+  translations:
+    zh: n. 习惯，习俗
+- word: customer
+  difficulty: 3
+  translations:
+    zh: n. 顾客，主顾
+- word: cut
+  difficulty: 1
+  translations:
+    zh: v. 切；剪；削；割 (cut, cut)
+- word: cute
+  difficulty: 1
+  translations:
+    zh: adj. 可爱的，漂亮迷人的
+- word: cycle
+  difficulty: 2
+  translations:
+    zh: v. 骑(自行)车
+- word: dad
+  difficulty: 1
+  translations:
+    zh: n. (口语)爸爸
+- word: daily
+  difficulty: 2
+  translations:
+    zh: adj. 每日的；日常的 adv. 每天 n. 日报
+- word: damage
+  difficulty: 2
+  translations:
+    zh: n. & v. 破坏，损害
+- word: dance
+  difficulty: 2
+  translations:
+    zh: n. & v. 跳舞
+- word: dancer
+  difficulty: 2
+  translations:
+    zh: n. 跳舞者，舞蹈演员
+- word: danger
+  difficulty: 2
+  translations:
+    zh: n. 危险
+- word: dangerous
+  difficulty: 3
+  translations:
+    zh: adj. 危险的
+- word: dare
+  difficulty: 1
+  translations:
+    zh: v. (后接不带 to 的不定式主要用于疑问，否定或条件句)敢，敢于
+- word: dark
+  difficulty: 1
+  translations:
+    zh: n. 黑暗；暗处；深色 adj. 黑暗的；暗淡的；深色的
+- word: date
+  difficulty: 1
+  translations:
+    zh: n. 日期；约会
+- word: daughter
+  difficulty: 3
+  translations:
+    zh: n. 女儿
+- word: day
+  difficulty: 1
+  translations:
+    zh: n. (一)天，(一)日；白天
+- word: dead
+  difficulty: 1
+  translations:
+    zh: adj. 死的；无生命的
+- word: deal
+  difficulty: 1
+  translations:
+    zh: v. 对付；分配，分给；给予；经营 (dealt, dealt) n. 交易
+- word: dear
+  difficulty: 1
+  translations:
+    zh: adj. 亲爱的；贵的
+- word: death
+  difficulty: 2
+  translations:
+    zh: n. 死亡
+- word: debate
+  difficulty: 2
+  translations:
+    zh: v. & n. 争论，辩论；讨论
+- word: decide
+  difficulty: 2
+  translations:
+    zh: v. 决定；下决心
+- word: decision
+  difficulty: 3
+  translations:
+    zh: n. 决定；决心
+- word: decorate
+  difficulty: 3
+  translations:
+    zh: v. 装饰
+- word: deep
+  difficulty: 1
+  translations:
+    zh: adj. 深
+- word: degree
+  difficulty: 2
+  translations:
+    zh: n. 程度；度数；学位
+- word: delay
+  difficulty: 2
+  translations:
+    zh: v. & n. 拖延，延误，延期
+- word: delicious
+  difficulty: 3
+  translations:
+    zh: adj. 美味的，可口的
+- word: deliver
+  difficulty: 3
+  translations:
+    zh: v. 投递(信件，邮包等)；传送
+- word: dentist
+  difficulty: 3
+  translations:
+    zh: n. 牙科医生
+- word: deny
+  difficulty: 1
+  translations:
+    zh: v. 否认，否定
+- word: departure
+  difficulty: 3
+  translations:
+    zh: n. 离开
+- word: depend
+  difficulty: 2
+  translations:
+    zh: v. 依靠，依赖；取决于
+- word: describe
+  difficulty: 3
+  translations:
+    zh: v. 描写，叙述
+- word: deserve
+  difficulty: 3
+  translations:
+    zh: v. 应得，应受
+- word: design
+  difficulty: 2
+  translations:
+    zh: v. 设计，策划
+- word: desire
+  difficulty: 2
+  translations:
+    zh: n. 愿望；欲望 v. 渴望；热切希望
+- word: desk
+  difficulty: 1
+  translations:
+    zh: n. 书桌，写字台
+- word: destroy
+  difficulty: 3
+  translations:
+    zh: v. 破坏，毁坏
+- word: detail
+  difficulty: 2
+  translations:
+    zh: n. 细节
+- word: detective
+  difficulty: 3
+  translations:
+    zh: adj. 侦探的 n. 侦探
+- word: develop
+  difficulty: 3
+  translations:
+    zh: v. 发展；开发；培养
+- word: development
+  difficulty: 3
+  translations:
+    zh: n. 发展
+- word: dial
+  difficulty: 1
+  translations:
+    zh: v. 拨电话号码
+- word: dialogue
+  difficulty: 3
+  translations:
+    zh: n. 对话 (美 dialog)
+- word: diary
+  difficulty: 2
+  translations:
+    zh: n. 日记；日记簿
+- word: dictionary
+  difficulty: 3
+  translations:
+    zh: n. 词典，字典
+- word: die
+  difficulty: 1
+  translations:
+    zh: v. 死
+- word: diet
+  difficulty: 1
+  translations:
+    zh: n. 饮食；食谱；食物
+- word: difference
+  difficulty: 3
+  translations:
+    zh: n. 不同
+- word: different
+  difficulty: 3
+  translations:
+    zh: adj. 不同的，有差异的
+- word: difficult
+  difficulty: 3
+  translations:
+    zh: adj. 困难的，费力的
+- word: difficulty
+  difficulty: 3
+  translations:
+    zh: n. 困难
+- word: dig
+  difficulty: 1
+  translations:
+    zh: v. 挖；掘 (dug, dug)
+- word: dinner
+  difficulty: 2
+  translations:
+    zh: n. 正餐
+- word: direction
+  difficulty: 3
+  translations:
+    zh: n. 方向；趋势；用法说明
+- word: directly
+  difficulty: 3
+  translations:
+    zh: adv. 直接地
+- word: director
+  difficulty: 3
+  translations:
+    zh: n. 导演
+- word: dirty
+  difficulty: 2
+  translations:
+    zh: adj. 脏的
+- word: disadvantage
+  difficulty: 3
+  translations:
+    zh: n. 不利，劣势，短处
+- word: disappear
+  difficulty: 3
+  translations:
+    zh: v. 消失，不见
+- word: disappointed
+  difficulty: 3
+  translations:
+    zh: adj. 失望的，沮丧的
+- word: disaster
+  difficulty: 3
+  translations:
+    zh: n. 灾难；灾祸
+- word: discover
+  difficulty: 3
+  translations:
+    zh: v. 发现；看出
+- word: discuss
+  difficulty: 3
+  translations:
+    zh: v. 讨论，议论
+- word: discussion
+  difficulty: 3
+  translations:
+    zh: n. 讨论
+- word: dish
+  difficulty: 1
+  translations:
+    zh: n. 盘，碟；盘装菜；盘形物
+- word: dishonest
+  difficulty: 3
+  translations:
+    zh: adj. 不诚实的，欺骗性的
+- word: dislike
+  difficulty: 3
+  translations:
+    zh: v. 不喜欢；厌恶
+- word: distance
+  difficulty: 3
+  translations:
+    zh: n. 距离
+- word: disturb
+  difficulty: 3
+  translations:
+    zh: v. 扰乱；打扰
+- word: divide
+  difficulty: 2
+  translations:
+    zh: v. 分，划分；(算术用语)除
+- word: do
+  difficulty: 1
+  translations:
+    zh: v. & aux. 做，干(用以构成疑问句及否定句。第三人 (did，done)称单数现在时用 does)
+- word: doctor
+  difficulty: 2
+  translations:
+    zh: n. 医生
+- word: dog
+  difficulty: 1
+  translations:
+    zh: n. 狗
+- word: dollar
+  difficulty: 2
+  translations:
+    zh: n. 元(美国、加拿大、澳大利亚等国货币单位)
+- word: door
+  difficulty: 1
+  translations:
+    zh: n. 门；通道
+- word: double
+  difficulty: 2
+  translations:
+    zh: adj. 两倍的；双的
+- word: down
+  difficulty: 1
+  translations:
+    zh: prep. 沿着，沿……而下 adv. 向下
+- word: download
+  difficulty: 3
+  translations:
+    zh: v. 下载
+- word: downstairs
+  difficulty: 3
+  translations:
+    zh: adv. 在楼下；到楼下
+- word: draw
+  difficulty: 1
+  translations:
+    zh: v. 绘画；绘制；拉，拖 (drew, drawn)
+- word: dream
+  difficulty: 2
+  translations:
+    zh: n. & v. 梦，梦想 (dreamt, dreamt 或 dreamed, dreamed)
+- word: dress
+  difficulty: 2
+  translations:
+    zh: n. 女服，连衣裙；(统指)服装；童装 v. 穿衣；穿着
+- word: drink
+  difficulty: 2
+  translations:
+    zh: v. 喝，饮 (drank, drunk) n. 饮料；喝酒
+- word: drive
+  difficulty: 2
+  translations:
+    zh: v. 驾驶，开(车)；驱赶 (drove, driven)
+- word: driver
+  difficulty: 2
+  translations:
+    zh: n. 司机，驾驶员
+- word: drop
+  difficulty: 1
+  translations:
+    zh: n. 滴 v. 掉下，落下；扔掉；放弃
+- word: dry
+  difficulty: 1
+  translations:
+    zh: adj. 干的；干燥的
+- word: duck
+  difficulty: 1
+  translations:
+    zh: n. 鸭子
+- word: dull
+  difficulty: 1
+  translations:
+    zh: adj. 单调无味的
+- word: during
+  difficulty: 2
+  translations:
+    zh: prep. 在……期间；在……过程中
+- word: duty
+  difficulty: 1
+  translations:
+    zh: n. 责任
+- word: each
+  difficulty: 1
+  translations:
+    zh: adj. & pron. 每人；每个；每件
+- word: eager
+  difficulty: 2
+  translations:
+    zh: adj. 渴望的，热切的
+- word: ear
+  difficulty: 1
+  translations:
+    zh: n. 耳朵
+- word: early
+  difficulty: 2
+  translations:
+    zh: adj. 早的 adv. 早地
+- word: earth
+  difficulty: 2
+  translations:
+    zh: n. 地球；土，泥；大地
+- word: earthquake
+  difficulty: 3
+  translations:
+    zh: n. 地震
+- word: easily
+  difficulty: 2
+  translations:
+    zh: adv. 容易地
+- word: east
+  difficulty: 1
+  translations:
+    zh: adj. 东方的；东部的 n. 东，东方；东部
+- word: easy
+  difficulty: 1
+  translations:
+    zh: adj. 容易的，不费力的
+- word: eat
+  difficulty: 1
+  translations:
+    zh: v. 吃 (ate, eaten)
+- word: economy
+  difficulty: 3
+  translations:
+    zh: n. 经济
+- word: education
+  difficulty: 3
+  translations:
+    zh: n. 教育
+- word: educational
+  difficulty: 3
+  translations:
+    zh: adj. 教育的
+- word: effect
+  difficulty: 2
+  translations:
+    zh: n. 效果
+- word: effort
+  difficulty: 2
+  translations:
+    zh: n. 精力，努力
+- word: egg
+  difficulty: 1
+  translations:
+    zh: n. 蛋；卵
+- word: either
+  difficulty: 2
+  translations:
+    zh: adj. 两方任一方的；二者之一的 pron. 二者之一；要么…… adv. (用于否定句或短语后)也(不)
+- word: elder
+  difficulty: 2
+  translations:
+    zh: adj. 年龄较大的；前辈的
+- word: electric
+  difficulty: 3
+  translations:
+    zh: adj. 电的
+- word: electricity
+  difficulty: 3
+  translations:
+    zh: n. 电
+- word: elementary
+  difficulty: 3
+  translations:
+    zh: adj. 初级的；基本的
+- word: elephant
+  difficulty: 3
+  translations:
+    zh: n. 大象
+- word: else
+  difficulty: 1
+  translations:
+    zh: adv. 别的；其他的
+- word: e-mail
+  difficulty: 2
+  translations:
+    zh: n. 电子邮件 (email) v. 发电子邮件
+- word: embarrassed
+  difficulty: 3
+  translations:
+    zh: adj. 局促不安的；为难的；尴尬的；窘迫的
+- word: emergency
+  difficulty: 3
+  translations:
+    zh: n. 紧急情况；突发事件
+- word: empty
+  difficulty: 2
+  translations:
+    zh: adj. 空的
+- word: enable
+  difficulty: 2
+  translations:
+    zh: v. 使……能够，使……有能力
+- word: encourage
+  difficulty: 3
+  translations:
+    zh: v. 鼓励
+- word: end
+  difficulty: 1
+  translations:
+    zh: n. 末尾；终点；结束 v. 结束，终止
+- word: enemy
+  difficulty: 2
+  translations:
+    zh: n. 敌人；敌军
+- word: energy
+  difficulty: 2
+  translations:
+    zh: n. 精力；能量
+- word: engine
+  difficulty: 2
+  translations:
+    zh: n. 发动机，引擎
+- word: engineer
+  difficulty: 3
+  translations:
+    zh: n. 工程师；技师
+- word: enjoy
+  difficulty: 2
+  translations:
+    zh: v. 欣赏；享受；喜欢
+- word: enjoyable
+  difficulty: 3
+  translations:
+    zh: adj. 使人愉快的；使人欢乐的
+- word: enough
+  difficulty: 2
+  translations:
+    zh: adj. 足够的；充分的 adv. 足够地；充分地 n. 足够；充足
+- word: enrich
+  difficulty: 2
+  translations:
+    zh: v. 使……丰富
+- word: enter
+  difficulty: 2
+  translations:
+    zh: v. 进入；参加
+- word: entertainment
+  difficulty: 3
+  translations:
+    zh: n. 娱乐；消遣；款待
+- word: entrance
+  difficulty: 3
+  translations:
+    zh: n. 入口；入场
+- word: envelope
+  difficulty: 3
+  translations:
+    zh: n. 信封
+- word: environment
+  difficulty: 3
+  translations:
+    zh: n. 环境
+- word: equal
+  difficulty: 2
+  translations:
+    zh: adj. 平等的 v. 等于
+- word: escape
+  difficulty: 2
+  translations:
+    zh: n. & v. 逃跑；逃脱
+- word: especially
+  difficulty: 3
+  translations:
+    zh: adv. 特别地，尤其
+- word: eve
+  difficulty: 1
+  translations:
+    zh: n. (节日的)前夜，前夕
+- word: even
+  difficulty: 1
+  translations:
+    zh: adv. 甚至；连(……都)；更
+- word: evening
+  difficulty: 3
+  translations:
+    zh: n. 傍晚，晚上
+- word: event
+  difficulty: 2
+  translations:
+    zh: n. 事件，大事；比赛项目
+- word: ever
+  difficulty: 1
+  translations:
+    zh: adv. 曾经；无论何时
+- word: every
+  difficulty: 2
+  translations:
+    zh: adj. 每一，每个的
+- word: everybody
+  difficulty: 3
+  translations:
+    zh: pron. 每人，人人
+- word: everyone
+  difficulty: 3
+  translations:
+    zh: pron. 每人，人人
+- word: everyday
+  difficulty: 3
+  translations:
+    zh: adj. 每日的；日常的
+- word: everything
+  difficulty: 3
+  translations:
+    zh: pron. 每件事，事事
+- word: everywhere
+  difficulty: 3
+  translations:
+    zh: adv. 到处
+- word: exactly
+  difficulty: 3
+  translations:
+    zh: adv. 确切的(表示赞同的回答)；确实如此
+- word: exam
+  difficulty: 1
+  translations:
+    zh: n. 考试，测试；检查 =examination
+- word: examine
+  difficulty: 3
+  translations:
+    zh: v. 检查，细查；对……进行考试
+- word: example
+  difficulty: 3
+  translations:
+    zh: n. 例子；榜样
+- word: excellent
+  difficulty: 3
+  translations:
+    zh: adj. 极好的，优秀的
+- word: except
+  difficulty: 2
+  translations:
+    zh: prep. 除……之外
+- word: exchange
+  difficulty: 3
+  translations:
+    zh: n. 交换；交流
+- word: excited
+  difficulty: 3
+  translations:
+    zh: adj. 兴奋的
+- word: exciting
+  difficulty: 3
+  translations:
+    zh: adj. 使人兴奋的
+- word: excuse
+  difficulty: 2
+  translations:
+    zh: v. 原谅；宽恕 n. 借口；辩解
+- word: exercise
+  difficulty: 3
+  translations:
+    zh: n. 锻炼，做操；练习，习题 v. 锻炼；运用
+- word: exhibition
+  difficulty: 3
+  translations:
+    zh: n. 展览；展览会
+- word: exist
+  difficulty: 2
+  translations:
+    zh: v. 存在
+- word: exit
+  difficulty: 1
+  translations:
+    zh: n. 出口，通道 v. 离别；退出
+- word: expect
+  difficulty: 2
+  translations:
+    zh: v. 预料；期待；认为
+- word: expensive
+  difficulty: 3
+  translations:
+    zh: adj. 昂贵的
+- word: experience
+  difficulty: 3
+  translations:
+    zh: n. 经验；经历
+- word: experiment
+  difficulty: 3
+  translations:
+    zh: n. 实验
+- word: explain
+  difficulty: 3
+  translations:
+    zh: v. 解释，说明
+- word: explore
+  difficulty: 3
+  translations:
+    zh: v. 探索；探测
+- word: express
+  difficulty: 3
+  translations:
+    zh: v. 表达；表示 n. 快车
+- word: extra
+  difficulty: 2
+  translations:
+    zh: adv. 特别地，非常；另外 adj. 额外的
+- word: eye
+  difficulty: 1
+  translations:
+    zh: n. 眼睛
+- word: fable
+  difficulty: 2
+  translations:
+    zh: n. 寓言
+- word: face
+  difficulty: 1
+  translations:
+    zh: n. 脸，面孔 v. 面对
+- word: fact
+  difficulty: 1
+  translations:
+    zh: n. 事实，现实；实际
+- word: factory
+  difficulty: 3
+  translations:
+    zh: n. 工厂
+- word: fail
+  difficulty: 1
+  translations:
+    zh: v. 失败；不及格
+- word: fair
+  difficulty: 1
+  translations:
+    zh: adj. 公平的，合理的；金色的 n. 集市
+- word: fall
+  difficulty: 1
+  translations:
+    zh: v. 落下，降落；倒下；跌倒 (fell, fallen) n. (美)秋季
+- word: familiar
+  difficulty: 3
+  translations:
+    zh: adj. 熟悉的
+- word: family
+  difficulty: 2
+  translations:
+    zh: n. 家庭；家族；家人
+- word: famous
+  difficulty: 2
+  translations:
+    zh: adj. 著名的
+- word: fan
+  difficulty: 1
+  translations:
+    zh: n. (电影、运动等的)迷；热心的爱好者(支持者)；扇子
+- word: far
+  difficulty: 1
+  translations:
+    zh: adj. 远的 adv. 远地
+- word: fare
+  difficulty: 1
+  translations:
+    zh: n. 票价；费用
+- word: farm
+  difficulty: 1
+  translations:
+    zh: n. 农场；农庄
+- word: farmer
+  difficulty: 2
+  translations:
+    zh: n. 农民，农夫
+- word: fashion
+  difficulty: 3
+  translations:
+    zh: n. 时尚
+- word: fast
+  difficulty: 1
+  translations:
+    zh: adj. 快的，迅速的 adv. 快地，迅速地
+- word: fasten
+  difficulty: 2
+  translations:
+    zh: v. 系；扎
+- word: fat
+  difficulty: 1
+  translations:
+    zh: adj. 胖的；肥的 n. 脂肪
+- word: father
+  difficulty: 2
+  translations:
+    zh: n. 父亲
+- word: favour
+  difficulty: 2
+  translations:
+    zh: n. 恩惠；好意；帮助 (美 favor)
+- word: favourite
+  difficulty: 3
+  translations:
+    zh: adj. 最喜爱的 (美 favorite) n. 特别喜爱的人(或物)
+- word: fear
+  difficulty: 1
+  translations:
+    zh: n. 害怕；恐惧
+- word: feed
+  difficulty: 1
+  translations:
+    zh: v. 喂养；饲养 (fed, fed)
+- word: feel
+  difficulty: 1
+  translations:
+    zh: v. &. link 感觉，觉得；摸，触 (felt, felt)
+- word: female
+  difficulty: 2
+  translations:
+    zh: adj. 女的；女性的；雌性的
+- word: fence
+  difficulty: 2
+  translations:
+    zh: n. 栅栏；围栏；篱笆
+- word: ferry
+  difficulty: 2
+  translations:
+    zh: n. 渡船
+- word: festival
+  difficulty: 3
+  translations:
+    zh: n. 节日
+- word: fever
+  difficulty: 2
+  translations:
+    zh: n. 发烧；发热
+- word: few
+  difficulty: 1
+  translations:
+    zh: pron. 不多；少数 adj. 不多的；少数的
+- word: field
+  difficulty: 2
+  translations:
+    zh: n. 田地；牧场；场地
+- word: fight
+  difficulty: 2
+  translations:
+    zh: v. & n. 打仗；打架；争论 (fought, fought)
+- word: figure
+  difficulty: 2
+  translations:
+    zh: n. (人的)体型，外形；数字
+- word: fill
+  difficulty: 1
+  translations:
+    zh: v. 填空；装满；充满
+- word: film
+  difficulty: 1
+  translations:
+    zh: n. 电影；影片；胶卷
+- word: final
+  difficulty: 2
+  translations:
+    zh: adj. 最后的；终极的
+- word: finally
+  difficulty: 3
+  translations:
+    zh: adv. 最后；最终
+- word: find
+  difficulty: 1
+  translations:
+    zh: v. 找到；发现；发觉 (found, found)
+- word: fine
+  difficulty: 1
+  translations:
+    zh: adj. 晴朗的；美好的；(身体)健康的
+- word: finger
+  difficulty: 2
+  translations:
+    zh: n. 手指
+- word: finish
+  difficulty: 2
+  translations:
+    zh: v. 结束；做完
+- word: fire
+  difficulty: 1
+  translations:
+    zh: n. 火；火炉；火灾 v. 开火，开(枪，炮等)，射击
+- word: fireman
+  difficulty: 3
+  translations:
+    zh: n. 消防队员
+- word: firework
+  difficulty: 3
+  translations:
+    zh: n. 焰火
+- word: first
+  difficulty: 2
+  translations:
+    zh: adj. 第一的；最初的 adv. 第一；首先；最初 n. 开始；开端
+- word: fish
+  difficulty: 1
+  translations:
+    zh: n. 鱼；鱼肉 v. 钓鱼；捕鱼
+- word: fisherman
+  difficulty: 3
+  translations:
+    zh: n. 渔夫，渔民
+- word: fit
+  difficulty: 1
+  translations:
+    zh: v. (使)适合，与……相配 (fit, fit；fitted, fitted) adj. 健康的， 适合的
+- word: fix
+  difficulty: 1
+  translations:
+    zh: v. 修理；安装
+- word: flash
+  difficulty: 2
+  translations:
+    zh: n. 闪；闪光；转瞬间
+- word: flag
+  difficulty: 1
+  translations:
+    zh: n. 旗；旗舰
+- word: flat
+  difficulty: 1
+  translations:
+    zh: n. 一套房间；公寓
+- word: flight
+  difficulty: 2
+  translations:
+    zh: n. 航班；飞行
+- word: flood
+  difficulty: 2
+  translations:
+    zh: n. 洪水，水灾
+- word: floor
+  difficulty: 2
+  translations:
+    zh: n. 地面，地板；(楼房的)层
+- word: flower
+  difficulty: 2
+  translations:
+    zh: n. 花
+- word: flu
+  difficulty: 1
+  translations:
+    zh: n. 流感
+- word: fly
+  difficulty: 1
+  translations:
+    zh: v. 飞；飞行；乘飞机旅行；(旗子等)飘动 (flew, flown) v. 放(风筝、飞机模型等) n. 飞行；苍蝇
+- word: focus
+  difficulty: 2
+  translations:
+    zh: v. 集中
+- word: follow
+  difficulty: 2
+  translations:
+    zh: v. 听从；跟随；仿效；跟得上
+- word: following
+  difficulty: 3
+  translations:
+    zh: adj. 下列的；接着的；以下的
+- word: fond
+  difficulty: 1
+  translations:
+    zh: adj. 喜爱的
+- word: food
+  difficulty: 1
+  translations:
+    zh: n. 食物，食品
+- word: fool
+  difficulty: 1
+  translations:
+    zh: n. 傻子 v. 愚弄，欺骗
+- word: foolish
+  difficulty: 3
+  translations:
+    zh: adj. 愚蠢的，傻的
+- word: foot
+  difficulty: 1
+  translations:
+    zh: n. 足，脚；英尺 (复 feet)
+- word: football
+  difficulty: 3
+  translations:
+    zh: n. (英式)足球；(美式)橄榄球
+- word: for
+  difficulty: 1
+  translations:
+    zh: prep. (表示目的、用途)为了；(表示方向)向；(表示时间、距离)达；(表示原因)因为
+- word: forecast
+  difficulty: 3
+  translations:
+    zh: n. & v. 预告，预报
+- word: foreign
+  difficulty: 3
+  translations:
+    zh: adj. 外国的
+- word: foreigner
+  difficulty: 3
+  translations:
+    zh: n. 外国人
+- word: forest
+  difficulty: 2
+  translations:
+    zh: n. 森林
+- word: forever
+  difficulty: 3
+  translations:
+    zh: adv. 永远；永恒地
+- word: forget
+  difficulty: 2
+  translations:
+    zh: v. 忘记；忘掉 (forgot, forgotten)
+- word: forgetful
+  difficulty: 3
+  translations:
+    zh: adj. 健忘的
+- word: forgive
+  difficulty: 3
+  translations:
+    zh: v. 原谅；宽恕
+- word: fork
+  difficulty: 1
+  translations:
+    zh: n. 叉
+- word: form
+  difficulty: 1
+  translations:
+    zh: n. 形式，方式 v. 形成
+- word: forward
+  difficulty: 3
+  translations:
+    zh: adv. 向前，前进；今后
+- word: fountain
+  difficulty: 3
+  translations:
+    zh: n. 喷泉
+- word: free
+  difficulty: 1
+  translations:
+    zh: adj. 自由的，空闲的；免费的
+- word: freedom
+  difficulty: 3
+  translations:
+    zh: n. 自由
+- word: freeze
+  difficulty: 2
+  translations:
+    zh: v. 结冰 (froze, frozen)
+- word: freezing
+  difficulty: 3
+  translations:
+    zh: adj. 结冰的；极冷的
+- word: fresh
+  difficulty: 2
+  translations:
+    zh: adj. 新鲜的
+- word: fridge
+  difficulty: 2
+  translations:
+    zh: n. 冰箱
+- word: fried
+  difficulty: 2
+  translations:
+    zh: adj. 油煎的
+- word: friend
+  difficulty: 2
+  translations:
+    zh: n. 朋友
+- word: friendly
+  difficulty: 3
+  translations:
+    zh: adj. 朋友般的；友好的
+- word: friendship
+  difficulty: 3
+  translations:
+    zh: n. 友谊
+- word: frighten
+  difficulty: 3
+  translations:
+    zh: v. 使害怕
+- word: frightened
+  difficulty: 3
+  translations:
+    zh: adj. 受惊吓的；吃惊的
+- word: frightening
+  difficulty: 3
+  translations:
+    zh: adj. 恐怖的
+- word: from
+  difficulty: 1
+  translations:
+    zh: prep. (表示起点)从；自；(表示时间)从……开始；(表示距离)离……；距……(表示来源)来自
+- word: front
+  difficulty: 2
+  translations:
+    zh: adj. 前面的；前部的 n. 前面；前部；前线
+- word: frozen
+  difficulty: 2
+  translations:
+    zh: adj. 冰冻的
+- word: fruit
+  difficulty: 2
+  translations:
+    zh: n. 水果；果实
+- word: fuel
+  difficulty: 1
+  translations:
+    zh: n. 燃料
+- word: full
+  difficulty: 1
+  translations:
+    zh: adj. 满的，充满的；完全的
+- word: fun
+  difficulty: 1
+  translations:
+    zh: n. 乐趣；有趣的事；娱乐；玩笑
+- word: funny
+  difficulty: 2
+  translations:
+    zh: adj. 滑稽的，可笑的
+- word: furniture
+  difficulty: 3
+  translations:
+    zh: n. (总称)家具
+- word: future
+  difficulty: 2
+  translations:
+    zh: n. 将来，未来
+- word: gain
+  difficulty: 1
+  translations:
+    zh: v. 获得，得到
+- word: game
+  difficulty: 1
+  translations:
+    zh: n. 游戏；运动；比赛
+- word: garden
+  difficulty: 2
+  translations:
+    zh: n. 花园，果园，菜园
+- word: gas
+  difficulty: 1
+  translations:
+    zh: n. 气态；气体；煤气
+- word: gate
+  difficulty: 1
+  translations:
+    zh: n. 大门
+- word: general
+  difficulty: 3
+  translations:
+    zh: adj. 大体的，笼统的，总的
+- word: generation
+  difficulty: 3
+  translations:
+    zh: n. 代，一代
+- word: generous
+  difficulty: 3
+  translations:
+    zh: adj. 慷慨的；大方的
+- word: gentle
+  difficulty: 2
+  translations:
+    zh: adj. 温柔的，轻轻的
+- word: gentleman
+  difficulty: 3
+  translations:
+    zh: n. 绅士；先生
+- word: gently
+  difficulty: 2
+  translations:
+    zh: adv. 轻柔地
+- word: geography
+  difficulty: 3
+  translations:
+    zh: n. 地理
+- word: get
+  difficulty: 1
+  translations:
+    zh: v. 成为，变得；得到；到达；(got, got)(用于 have got 短语中)具有
+- word: gift
+  difficulty: 1
+  translations:
+    zh: n. 赠品；礼物
+- word: girl
+  difficulty: 1
+  translations:
+    zh: n. 女孩
+- word: give
+  difficulty: 1
+  translations:
+    zh: v. 给；递给；付出；给予 (gave, given)
+- word: glad
+  difficulty: 1
+  translations:
+    zh: adj. 高兴的；乐意的
+- word: glass
+  difficulty: 2
+  translations:
+    zh: n. 玻璃杯；玻璃；(复)眼镜
+- word: go
+  difficulty: 1
+  translations:
+    zh: v. 去；走；驶；通到；到达 (went, gone)
+- word: goal
+  difficulty: 1
+  translations:
+    zh: n. 目标
+- word: gold
+  difficulty: 1
+  translations:
+    zh: n. 黄金
+- word: golden
+  difficulty: 2
+  translations:
+    zh: adj. 金色的
+- word: good
+  difficulty: 1
+  translations:
+    zh: adj. 好；良好 (比较级 better，最高级 best)
+- word: government
+  difficulty: 3
+  translations:
+    zh: n. 政府
+- word: grade
+  difficulty: 2
+  translations:
+    zh: n. 等级；(中小学的)学年；成绩，分数
+- word: graduate
+  difficulty: 3
+  translations:
+    zh: v. 毕业 n. 大学毕业生
+- word: grandma
+  difficulty: 3
+  translations:
+    zh: n. 奶奶；外婆 =grandmother
+- word: grandpa
+  difficulty: 3
+  translations:
+    zh: n. 爷爷；外公 =grandfather
+- word: grape
+  difficulty: 2
+  translations:
+    zh: n. 葡萄
+- word: grass
+  difficulty: 2
+  translations:
+    zh: n. 草；草场；牧草
+- word: great
+  difficulty: 2
+  translations:
+    zh: adj. 伟大的；重要的；(口语)好极了，很好
+- word: green
+  difficulty: 2
+  translations:
+    zh: adj. 绿色的；青的 n. 绿色
+- word: greenhouse
+  difficulty: 3
+  translations:
+    zh: n. 温室，暖房
+- word: greet
+  difficulty: 2
+  translations:
+    zh: v. 问候；向……致敬
+- word: ground
+  difficulty: 2
+  translations:
+    zh: n. 地面
+- word: group
+  difficulty: 2
+  translations:
+    zh: n. 组，群
+- word: grow
+  difficulty: 1
+  translations:
+    zh: v. 生长；发育；种植；变成 (grew, grown)
+- word: guess
+  difficulty: 2
+  translations:
+    zh: v. 猜测；推测
+- word: guest
+  difficulty: 2
+  translations:
+    zh: n. 客人，宾客
+- word: guide
+  difficulty: 2
+  translations:
+    zh: n. 向导，导游；指南
+- word: guitar
+  difficulty: 2
+  translations:
+    zh: n. 吉他
+- word: gun
+  difficulty: 1
+  translations:
+    zh: n. 枪；炮
+- word: habit
+  difficulty: 2
+  translations:
+    zh: n. 习惯
+- word: hair
+  difficulty: 1
+  translations:
+    zh: n. 头发
+- word: half
+  difficulty: 1
+  translations:
+    zh: adj. & n. 半，一半，半个
+- word: hall
+  difficulty: 1
+  translations:
+    zh: n. 大厅，会堂，礼堂
+- word: hamburger
+  difficulty: 3
+  translations:
+    zh: n. 汉堡包
+- word: hand
+  difficulty: 1
+  translations:
+    zh: n. 手；指针 v. 递；给；交付；交进
+- word: hang
+  difficulty: 1
+  translations:
+    zh: v. 处绞刑；上吊 (hanged, hanged)(hung, hung)          v.   悬挂；把……吊
+- word: happen
+  difficulty: 2
+  translations:
+    zh: v. (偶然)发生；碰巧
+- word: happily
+  difficulty: 3
+  translations:
+    zh: adv. 幸福地；快乐地，高兴地
+- word: happiness
+  difficulty: 3
+  translations:
+    zh: n. 幸福，快乐
+- word: happy
+  difficulty: 2
+  translations:
+    zh: adj. 幸福的；快乐的，高兴的
+- word: hard
+  difficulty: 1
+  translations:
+    zh: adv. 努力地；使劲；猛烈地 adj. 硬的；困难的；艰难的
+- word: hardly
+  difficulty: 2
+  translations:
+    zh: adv. 几乎不
+- word: hardworking
+  difficulty: 3
+  translations:
+    zh: adj. 努力工作的
+- word: harm
+  difficulty: 1
+  translations:
+    zh: v. & n. 伤害
+- word: harmful
+  difficulty: 3
+  translations:
+    zh: adj. 有害的；导致损害的
+- word: hat
+  difficulty: 1
+  translations:
+    zh: n. 帽子
+- word: hate
+  difficulty: 1
+  translations:
+    zh: v. & n. 不喜欢；恨；讨厌
+- word: have
+  difficulty: 1
+  translations:
+    zh: v. 有；吃；喝；进行 (had, had)
+- word: head
+  difficulty: 1
+  translations:
+    zh: n. 头；头脑；首脑
+- word: headache
+  difficulty: 3
+  translations:
+    zh: n. 头疼
+- word: headline
+  difficulty: 3
+  translations:
+    zh: n. (报刊的)大字标题
+- word: headmaster
+  difficulty: 3
+  translations:
+    zh: n. (英)中小学校长
+- word: health
+  difficulty: 2
+  translations:
+    zh: n. 健康
+- word: healthy
+  difficulty: 3
+  translations:
+    zh: adj. 健康的
+- word: hear
+  difficulty: 1
+  translations:
+    zh: v. 听见；听说；得知 (heard, heard)
+- word: heart
+  difficulty: 2
+  translations:
+    zh: n. 心；心脏
+- word: heat
+  difficulty: 1
+  translations:
+    zh: n. 热度；热量 v. 加热
+- word: heavily
+  difficulty: 3
+  translations:
+    zh: adv. 沉重地；大量地
+- word: heavy
+  difficulty: 2
+  translations:
+    zh: adj. 重的
+- word: height
+  difficulty: 2
+  translations:
+    zh: n. 高度
+- word: hello
+  difficulty: 2
+  translations:
+    zh: int. 喂；你好
+- word: help
+  difficulty: 1
+  translations:
+    zh: n. & v. 帮助，帮忙
+- word: helpful
+  difficulty: 3
+  translations:
+    zh: adj. 有帮助的，有益的
+- word: helpless
+  difficulty: 3
+  translations:
+    zh: adj. 无助的，没有帮助的
+- word: here
+  difficulty: 1
+  translations:
+    zh: adv. 这里，在这里；向这里
+- word: hero
+  difficulty: 1
+  translations:
+    zh: n. 英雄，勇士；男主角
+- word: hesitate
+  difficulty: 3
+  translations:
+    zh: v. 犹豫，踌躇
+- word: hide
+  difficulty: 1
+  translations:
+    zh: v. 把……藏起来；隐藏 (hid, hidden)
+- word: high
+  difficulty: 1
+  translations:
+    zh: adj. 高的
+- word: hill
+  difficulty: 1
+  translations:
+    zh: n. 小山
+- word: historical
+  difficulty: 3
+  translations:
+    zh: adj. 历史的，历史上
+- word: history
+  difficulty: 3
+  translations:
+    zh: n. 历史，历史学
+- word: hit
+  difficulty: 1
+  translations:
+    zh: v. 打，撞，击中，碰撞 (hit, hit)
+- word: hobby
+  difficulty: 2
+  translations:
+    zh: n. 爱好，嗜好
+- word: hold
+  difficulty: 1
+  translations:
+    zh: v. 拿；抱；握住；举行；进行；保持；容纳 (held, held)
+- word: hole
+  difficulty: 1
+  translations:
+    zh: n. 洞，坑
+- word: holiday
+  difficulty: 3
+  translations:
+    zh: n. 假日；假期
+- word: home
+  difficulty: 1
+  translations:
+    zh: n. 家 adv. 在家；到家；回家
+- word: homeless
+  difficulty: 3
+  translations:
+    zh: adj. 无家可归的
+- word: hometown
+  difficulty: 3
+  translations:
+    zh: n. 家乡，故乡
+- word: homework
+  difficulty: 3
+  translations:
+    zh: n. 家庭作业
+- word: honest
+  difficulty: 2
+  translations:
+    zh: adj. 诚实的；正直的
+- word: honesty
+  difficulty: 3
+  translations:
+    zh: n. 诚实
+- word: honey
+  difficulty: 2
+  translations:
+    zh: n. 蜂蜜
+- word: honour
+  difficulty: 2
+  translations:
+    zh: n. 荣誉，光荣 (美 honor)
+- word: hope
+  difficulty: 1
+  translations:
+    zh: n. & v. 希望
+- word: horrible
+  difficulty: 3
+  translations:
+    zh: adj. 令人恐惧的；恐怖的
+- word: horse
+  difficulty: 2
+  translations:
+    zh: n. 马
+- word: hospital
+  difficulty: 3
+  translations:
+    zh: n. 医院
+- word: host
+  difficulty: 1
+  translations:
+    zh: n. 主人；节目主持人
+- word: hot
+  difficulty: 1
+  translations:
+    zh: adj. 热的；辣的
+- word: hot-dog
+  difficulty: 3
+  translations:
+    zh: n. 热狗
+- word: hotel
+  difficulty: 2
+  translations:
+    zh: n. 旅馆，宾馆
+- word: hour
+  difficulty: 1
+  translations:
+    zh: n. 小时
+- word: house
+  difficulty: 2
+  translations:
+    zh: n. 房子；住宅，家
+- word: housework
+  difficulty: 3
+  translations:
+    zh: n. 家务活
+- word: how
+  difficulty: 1
+  translations:
+    zh: adv. (方法、手段、状态)怎样；如何；(程度、数量、价钱)多少；(感叹)多么
+- word: however
+  difficulty: 3
+  translations:
+    zh: adv. 可是 conj. 然而，可是；尽管如此
+- word: hug
+  difficulty: 1
+  translations:
+    zh: n. & v. 拥抱
+- word: huge
+  difficulty: 1
+  translations:
+    zh: adj. 巨大的，庞大的
+- word: human
+  difficulty: 2
+  translations:
+    zh: adj. 人的，人类的 n. (=human being) 人类
+- word: humorous
+  difficulty: 3
+  translations:
+    zh: adj. 幽默的，风趣的
+- word: hungry
+  difficulty: 2
+  translations:
+    zh: adj. 饥饿的
+- word: hunt
+  difficulty: 1
+  translations:
+    zh: v. 寻找；猎取
+- word: hurry
+  difficulty: 2
+  translations:
+    zh: v. 赶快；急忙 n. 赶紧；急忙
+- word: hurt
+  difficulty: 1
+  translations:
+    zh: v. 伤害；痛；使受伤痛 (hurt, hurt)
+- word: husband
+  difficulty: 3
+  translations:
+    zh: n. 丈夫
+- word: ice
+  difficulty: 1
+  translations:
+    zh: n. 冰
+- word: ice-cream
+  difficulty: 3
+  translations:
+    zh: n. 冰淇淋
+- word: idea
+  difficulty: 1
+  translations:
+    zh: n. 主意，意见，打算，想法
+- word: if
+  difficulty: 1
+  translations:
+    zh: conj. (连接状语从句)如果，假使；(连接宾语从句)是否，是不是
+- word: ignore
+  difficulty: 2
+  translations:
+    zh: v. 忽视；不理睬
+- word: ill
+  difficulty: 1
+  translations:
+    zh: adj. 有病的；不健康的
+- word: illness
+  difficulty: 3
+  translations:
+    zh: n. 疾病
+- word: imagine
+  difficulty: 3
+  translations:
+    zh: v. 想象；设想
+- word: immediately
+  difficulty: 3
+  translations:
+    zh: adv. 立即，马上
+- word: importance
+  difficulty: 3
+  translations:
+    zh: n. 重要性
+- word: important
+  difficulty: 3
+  translations:
+    zh: adj. 重要的
+- word: impossible
+  difficulty: 3
+  translations:
+    zh: adj. 不可能的
+- word: impression
+  difficulty: 3
+  translations:
+    zh: n. 印象
+- word: improve
+  difficulty: 3
+  translations:
+    zh: v. 改进，更新
+- word: in
+  difficulty: 1
+  translations:
+    zh: prep. 在……(位置)里(内)；在……(时间)；在……(情况、状态)中；以……方法；使用……(语言)；穿，戴；adv
+- word: inch
+  difficulty: 1
+  translations:
+    zh: n. 英寸
+- word: include
+  difficulty: 3
+  translations:
+    zh: v. 包含，包括
+- word: including
+  difficulty: 3
+  translations:
+    zh: prep. 包括；包含
+- word: income
+  difficulty: 2
+  translations:
+    zh: n. 收入，所得
+- word: increase
+  difficulty: 3
+  translations:
+    zh: v. & n. 增加
+- word: independent
+  difficulty: 3
+  translations:
+    zh: adj. 独立的；有主见的
+- word: indoor
+  difficulty: 2
+  translations:
+    zh: adj. 室内的
+- word: industry
+  difficulty: 3
+  translations:
+    zh: n. 工业，产业
+- word: information
+  difficulty: 3
+  translations:
+    zh: n. 信息；情报；资料
+- word: ink
+  difficulty: 1
+  translations:
+    zh: n. 墨水；油墨
+- word: inside
+  difficulty: 2
+  translations:
+    zh: prep. 在……里面 adv. 在里面
+- word: instead
+  difficulty: 3
+  translations:
+    zh: adv. 代替；顶替
+- word: instruction
+  difficulty: 3
+  translations:
+    zh: n. 用法说明；命令，指示；教导
+- word: interest
+  difficulty: 3
+  translations:
+    zh: n. 兴趣；趣味
+- word: interested
+  difficulty: 3
+  translations:
+    zh: adj. 感兴趣的
+- word: interesting
+  difficulty: 3
+  translations:
+    zh: adj. 有趣的；有意思的
+- word: international
+  difficulty: 3
+  translations:
+    zh: adj. 国际的
+- word: internet
+  difficulty: 3
+  translations:
+    zh: n. 互联网，因特网
+- word: interview
+  difficulty: 3
+  translations:
+    zh: n. & v. 采访，会见，面试
+- word: into
+  difficulty: 1
+  translations:
+    zh: prep. 到……里；向内；变成
+- word: introduce
+  difficulty: 3
+  translations:
+    zh: v. 介绍
+- word: invent
+  difficulty: 2
+  translations:
+    zh: v. 发明，创造
+- word: invention
+  difficulty: 3
+  translations:
+    zh: n. 发明，创造
+- word: inventor
+  difficulty: 3
+  translations:
+    zh: v. 发明家，创造者
+- word: investigate
+  difficulty: 3
+  translations:
+    zh: v. 调查
+- word: invitation
+  difficulty: 3
+  translations:
+    zh: n. 邀请，请帖
+- word: invite
+  difficulty: 2
+  translations:
+    zh: v. 邀请
+- word: iron
+  difficulty: 1
+  translations:
+    zh: n. 铁
+- word: island
+  difficulty: 2
+  translations:
+    zh: n. 岛
+- word: item
+  difficulty: 1
+  translations:
+    zh: n. 项目；节目；一件商品（物品）；一则
+- word: jacket
+  difficulty: 2
+  translations:
+    zh: n. 短上衣，夹克衫
+- word: jam
+  difficulty: 1
+  translations:
+    zh: n. 果酱；阻塞
+- word: jeans
+  difficulty: 2
+  translations:
+    zh: n. 牛仔裤
+- word: job
+  difficulty: 1
+  translations:
+    zh: n. 工作
+- word: join
+  difficulty: 1
+  translations:
+    zh: v. 参加，加入；连接
+- word: joke
+  difficulty: 1
+  translations:
+    zh: n. 笑话 v. 开玩笑
+- word: journalist
+  difficulty: 3
+  translations:
+    zh: n. 记者，新闻工作者
+- word: journey
+  difficulty: 3
+  translations:
+    zh: n. 旅行；旅程
+- word: joy
+  difficulty: 1
+  translations:
+    zh: n. 欢乐；高兴，乐趣
+- word: judge
+  difficulty: 2
+  translations:
+    zh: n. 裁判；审判员；法官 v. 审判；断定
+- word: juice
+  difficulty: 2
+  translations:
+    zh: n. 果汁
+- word: jump
+  difficulty: 1
+  translations:
+    zh: n. & v. 跳；跳跃
+- word: junior
+  difficulty: 2
+  translations:
+    zh: adj. 初级的；年少的
+- word: just
+  difficulty: 1
+  translations:
+    zh: adv. 刚才；恰好；不过；仅
+- word: keen
+  difficulty: 1
+  translations:
+    zh: adj. 热心的
+- word: keep
+  difficulty: 1
+  translations:
+    zh: v. 保持；保存；继续不断；培育，饲养 (kept, kept)
+- word: key
+  difficulty: 1
+  translations:
+    zh: n. 钥匙；答案；关键
+- word: keyboard
+  difficulty: 3
+  translations:
+    zh: n. 键盘
+- word: kick
+  difficulty: 1
+  translations:
+    zh: v. & n. 踢
+- word: kid
+  difficulty: 1
+  translations:
+    zh: v. 开玩笑 n. 小孩
+- word: kill
+  difficulty: 1
+  translations:
+    zh: v. 杀死，弄死
+- word: kilogram
+  difficulty: 3
+  translations:
+    zh: n. 千克(公斤)
+- word: kilometre
+  difficulty: 3
+  translations:
+    zh: n. 千米(公里)
+- word: kind
+  difficulty: 1
+  translations:
+    zh: n. 种；类 adj. 善良的；友好的
+- word: kindergarten
+  difficulty: 3
+  translations:
+    zh: n. 幼儿园
+- word: kindness
+  difficulty: 3
+  translations:
+    zh: n. 仁慈；好意
+- word: king
+  difficulty: 1
+  translations:
+    zh: n. 国王
+- word: kitchen
+  difficulty: 3
+  translations:
+    zh: n. 厨房
+- word: kite
+  difficulty: 1
+  translations:
+    zh: n. 风筝
+- word: knife
+  difficulty: 2
+  translations:
+    zh: n. 小刀 (复 knives)
+- word: knock
+  difficulty: 2
+  translations:
+    zh: n. & v. 敲(门)；打；击
+- word: know
+  difficulty: 1
+  translations:
+    zh: v. 知道；了解；认识；懂得 (knew, known)
+- word: knowledge
+  difficulty: 3
+  translations:
+    zh: n. 知识，学问
+- word: lab
+  difficulty: 1
+  translations:
+    zh: n. 实验室
+- word: lady
+  difficulty: 1
+  translations:
+    zh: n. 女士，夫人
+- word: lake
+  difficulty: 1
+  translations:
+    zh: n. 湖
+- word: lamp
+  difficulty: 1
+  translations:
+    zh: n. 灯
+- word: land
+  difficulty: 1
+  translations:
+    zh: n. 陆地；土地 v. 登陆；降落
+- word: language
+  difficulty: 3
+  translations:
+    zh: n. 语言
+- word: lantern
+  difficulty: 3
+  translations:
+    zh: n. 灯笼
+- word: large
+  difficulty: 2
+  translations:
+    zh: adj. 大的；巨大的
+- word: last
+  difficulty: 1
+  translations:
+    zh: adj. 最近刚过去的；最后的 adv. 最近刚过去；最后地 n. 最后 v. 持续，延续
+- word: late
+  difficulty: 1
+  translations:
+    zh: adj. 晚的；迟的 adv. 晚地；迟地
+- word: later
+  difficulty: 2
+  translations:
+    zh: adj. 晚些的，迟些的 adv. 后来，以后
+- word: laugh
+  difficulty: 2
+  translations:
+    zh: v. & n. 笑，大笑；嘲笑
+- word: law
+  difficulty: 1
+  translations:
+    zh: n. 法律
+- word: lawyer
+  difficulty: 2
+  translations:
+    zh: n. 律师
+- word: lay
+  difficulty: 1
+  translations:
+    zh: v. 放，搁；下(蛋) (laid, laid)
+- word: lazy
+  difficulty: 1
+  translations:
+    zh: adj. 懒惰的
+- word: lead
+  difficulty: 1
+  translations:
+    zh: v. 领导；带领 (led, led)
+- word: learn
+  difficulty: 2
+  translations:
+    zh: v. 学习，学会 (learnt，learnt；learned，learned)
+- word: leave
+  difficulty: 2
+  translations:
+    zh: v. 离开；把……留下；剩下 (left, left) n. 准假
+- word: lecture
+  difficulty: 3
+  translations:
+    zh: n. 讲座；演讲
+- word: left
+  difficulty: 1
+  translations:
+    zh: adj. 左边的 adv. 向左 n. 左，左边
+- word: leg
+  difficulty: 1
+  translations:
+    zh: n. 腿
+- word: lend
+  difficulty: 1
+  translations:
+    zh: v. 借(出)；把……借给 (lent, lent)
+- word: length
+  difficulty: 2
+  translations:
+    zh: n. 长度
+- word: lesson
+  difficulty: 2
+  translations:
+    zh: n. 课；功课；教训
+- word: let
+  difficulty: 1
+  translations:
+    zh: v. 让 (let, let)
+- word: letter
+  difficulty: 2
+  translations:
+    zh: n. 信；字母
+- word: level
+  difficulty: 2
+  translations:
+    zh: n. 水平线；水平
+- word: librarian
+  difficulty: 3
+  translations:
+    zh: n. 图书馆管理员
+- word: library
+  difficulty: 3
+  translations:
+    zh: n. 图书馆，图书室
+- word: lie
+  difficulty: 1
+  translations:
+    zh: n. & v. 谎言；说谎 v. (lay, lain) 躺；卧；位于
+- word: life
+  difficulty: 1
+  translations:
+    zh: n. 生命；生活；人生 (复 lives)
+- word: lift
+  difficulty: 1
+  translations:
+    zh: v. 举起，抬起 n. (英)电梯
+- word: light
+  difficulty: 2
+  translations:
+    zh: n. 光；灯光 adj. 明亮的；轻的；浅色的
+- word: like
+  difficulty: 1
+  translations:
+    zh: prep. 像，跟……一样 v. 喜欢；喜爱；想要(should/would like)
+- word: likely
+  difficulty: 2
+  translations:
+    zh: adj. 很可能的 adv. 很可能地
+- word: limited
+  difficulty: 3
+  translations:
+    zh: adj. 有限的，限制的
+- word: line
+  difficulty: 1
+  translations:
+    zh: n. 排，行；线路 v. 排队
+- word: link
+  difficulty: 1
+  translations:
+    zh: v. & n. 连接；联系
+- word: lion
+  difficulty: 1
+  translations:
+    zh: n. 狮子
+- word: liquid
+  difficulty: 2
+  translations:
+    zh: n. 液体
+- word: list
+  difficulty: 1
+  translations:
+    zh: n. 目录，清单
+- word: listen
+  difficulty: 2
+  translations:
+    zh: v. 听；仔细听
+- word: litter
+  difficulty: 2
+  translations:
+    zh: n. 废物，垃圾 v. 乱丢杂物
+- word: little
+  difficulty: 2
+  translations:
+    zh: adj. 小的，少的 (比较级 less，最高级 least) adv. 很少地，稍许 n. 没有多少，一点
+- word: live
+  difficulty: 1
+  translations:
+    zh: v. 生活；居住；活着
+- word: local
+  difficulty: 2
+  translations:
+    zh: adj. 当地的；地方的 n. 本地人
+- word: locate
+  difficulty: 2
+  translations:
+    zh: v. 坐落于；确定……的地方
+- word: location
+  difficulty: 3
+  translations:
+    zh: n. 位置；场所
+- word: lock
+  difficulty: 1
+  translations:
+    zh: n. & v. 锁
+- word: london
+  difficulty: 2
+  translations:
+    zh: n. 伦敦
+- word: lonely
+  difficulty: 2
+  translations:
+    zh: adj. 孤独的，寂寞的
+- word: long
+  difficulty: 1
+  translations:
+    zh: adj. (时间)长的，(距离)远的
+- word: look
+  difficulty: 1
+  translations:
+    zh: n. 看，瞧 v. 看；观看；看起来
+- word: lose
+  difficulty: 1
+  translations:
+    zh: v. 失去；丢失 (lost, lost)
+- word: lost
+  difficulty: 1
+  translations:
+    zh: adj. 丢失的，迷路的
+- word: lot
+  difficulty: 1
+  translations:
+    zh: n. 许多
+- word: loud
+  difficulty: 1
+  translations:
+    zh: adj. 大声的
+- word: loudly
+  difficulty: 2
+  translations:
+    zh: adv. 大声地
+- word: love
+  difficulty: 1
+  translations:
+    zh: n. & v. 爱；热爱；很喜欢
+- word: lovely
+  difficulty: 2
+  translations:
+    zh: adj. 美好的；可爱的
+- word: low
+  difficulty: 1
+  translations:
+    zh: adj. & adv. 低；矮
+- word: luck
+  difficulty: 1
+  translations:
+    zh: n. 运气，好运
+- word: luckily
+  difficulty: 3
+  translations:
+    zh: adv. 幸运地；侥幸地
+- word: lucky
+  difficulty: 2
+  translations:
+    zh: adj. 幸运的
+- word: luggage
+  difficulty: 3
+  translations:
+    zh: n. 行李
+- word: lunch
+  difficulty: 2
+  translations:
+    zh: n. 午餐；午饭
+- word: machine
+  difficulty: 3
+  translations:
+    zh: n. 机器
+- word: mad
+  difficulty: 1
+  translations:
+    zh: adj. 发疯的；生气的
+- word: magazine
+  difficulty: 3
+  translations:
+    zh: n. 杂志
+- word: magic
+  difficulty: 2
+  translations:
+    zh: n. 魔术；魔法
+- word: mail
+  difficulty: 1
+  translations:
+    zh: n. (美)邮件；邮递 v. 邮寄
+- word: main
+  difficulty: 1
+  translations:
+    zh: adj. 主要的
+- word: mainly
+  difficulty: 2
+  translations:
+    zh: adv. 主要地
+- word: major
+  difficulty: 2
+  translations:
+    zh: adj. 主要的 n. (大学中的)主修科目
+- word: make
+  difficulty: 1
+  translations:
+    zh: v. 制造；做；使得 (made, made)
+- word: male
+  difficulty: 1
+  translations:
+    zh: adj. 男(性)的；雄的 n. 男性
+- word: man
+  difficulty: 1
+  translations:
+    zh: n. 成年男人；人；人类 (复 men)
+- word: manage
+  difficulty: 2
+  translations:
+    zh: v. 管理；经营；处理；设法对付
+- word: manager
+  difficulty: 3
+  translations:
+    zh: n. 经理
+- word: manner
+  difficulty: 2
+  translations:
+    zh: n. 方式；态度，举止 (s)
+- word: many
+  difficulty: 1
+  translations:
+    zh: adj. 许多的 (比较级 more，最高级 most) pron. 许多人或物
+- word: map
+  difficulty: 1
+  translations:
+    zh: n. 地图
+- word: mark
+  difficulty: 1
+  translations:
+    zh: n. 标记，记号；符号；(考试等)分数 vt. 标明，作记号于；给……打分数
+- word: market
+  difficulty: 2
+  translations:
+    zh: n. 市场；集市
+- word: marry
+  difficulty: 2
+  translations:
+    zh: v. (使)成婚，结婚
+- word: match
+  difficulty: 2
+  translations:
+    zh: n. 比赛，竞赛；火柴 v. 与……匹配
+- word: material
+  difficulty: 3
+  translations:
+    zh: n. 材料，原料
+- word: maths
+  difficulty: 2
+  translations:
+    zh: n. (通常作单数用)数学 (=mathematics，美 math)
+- word: matter
+  difficulty: 2
+  translations:
+    zh: n. 要紧事，麻烦事，事情；问题；物质 v. (用于否定句和疑问句)要紧，有关系
+- word: may
+  difficulty: 1
+  translations:
+    zh: aux.   v. 可以；也许，可能 (might)
+- word: maybe
+  difficulty: 2
+  translations:
+    zh: adv. 可能，大概；也许
+- word: meal
+  difficulty: 1
+  translations:
+    zh: n. 一餐(饭)
+- word: mean
+  difficulty: 1
+  translations:
+    zh: v. (meant, meant)                意思是，意味着 adj. 刻薄的
+- word: meaning
+  difficulty: 3
+  translations:
+    zh: n. 意思，意义；含义
+- word: meat
+  difficulty: 1
+  translations:
+    zh: n. 肉
+- word: medical
+  difficulty: 3
+  translations:
+    zh: adj. 医学的，医疗的
+- word: medicine
+  difficulty: 3
+  translations:
+    zh: n. 药
+- word: medium
+  difficulty: 2
+  translations:
+    zh: adj. 中间的，中等的
+- word: meet
+  difficulty: 1
+  translations:
+    zh: v. 遇见，见到；会见；迎接；满足 (met, met) n. 会，集会
+- word: meeting
+  difficulty: 3
+  translations:
+    zh: n. 会；集会；会见
+- word: member
+  difficulty: 2
+  translations:
+    zh: n. 成员，会员
+- word: memory
+  difficulty: 2
+  translations:
+    zh: n. 回忆，记忆
+- word: mention
+  difficulty: 3
+  translations:
+    zh: v. 提到，说起
+- word: menu
+  difficulty: 1
+  translations:
+    zh: n. 菜单
+- word: message
+  difficulty: 3
+  translations:
+    zh: n. 消息；音信
+- word: metal
+  difficulty: 2
+  translations:
+    zh: n. 金属
+- word: method
+  difficulty: 2
+  translations:
+    zh: n. 方法，办法
+- word: metre
+  difficulty: 2
+  translations:
+    zh: n. 米，公尺 (美 meter)
+- word: middle
+  difficulty: 2
+  translations:
+    zh: n. 中间；当中；中部
+- word: mile
+  difficulty: 1
+  translations:
+    zh: n. 英里
+- word: milk
+  difficulty: 1
+  translations:
+    zh: n. 牛奶
+- word: mind
+  difficulty: 1
+  translations:
+    zh: n. 思想；想法 v. 介意；关心
+- word: minus
+  difficulty: 2
+  translations:
+    zh: prep. & adj. 负的，减去的
+- word: minute
+  difficulty: 2
+  translations:
+    zh: n. 分钟；一会儿，瞬间
+- word: mirror
+  difficulty: 2
+  translations:
+    zh: n. 镜子
+- word: miss
+  difficulty: 1
+  translations:
+    zh: v. 失去，错过，缺；惦记 n. 小姐，女士(称呼未婚妇女)
+- word: mistake
+  difficulty: 3
+  translations:
+    zh: n. 错误 v. 弄错，误解
+- word: mix
+  difficulty: 1
+  translations:
+    zh: v. 混合，搅拌
+- word: mixture
+  difficulty: 3
+  translations:
+    zh: n. 混合物
+- word: model
+  difficulty: 2
+  translations:
+    zh: n. 模型；范例；模范；模特
+- word: modern
+  difficulty: 2
+  translations:
+    zh: adj. 现代的
+- word: moment
+  difficulty: 2
+  translations:
+    zh: n. 片刻，瞬间
+- word: money
+  difficulty: 2
+  translations:
+    zh: n. 钱；货币
+- word: monitor
+  difficulty: 3
+  translations:
+    zh: n. 班长；监视器
+- word: monkey
+  difficulty: 2
+  translations:
+    zh: n. 猴子
+- word: month
+  difficulty: 2
+  translations:
+    zh: n. 月，月份
+- word: mood
+  difficulty: 1
+  translations:
+    zh: n. 心情，语气，气氛
+- word: moon
+  difficulty: 1
+  translations:
+    zh: n. 月球，月亮
+- word: more
+  difficulty: 1
+  translations:
+    zh: adj. 较多的；更大的；更多的 (much 或 many 的比较级) adv. 再；更 n. 更多的量
+- word: morning
+  difficulty: 3
+  translations:
+    zh: n. 早晨，上午
+- word: most
+  difficulty: 1
+  translations:
+    zh: adj. 最大的；最多的；(much 或 many 的最高级)大多数的；大部分的 adv. 最 n. 大部分，大多数
+- word: mother
+  difficulty: 2
+  translations:
+    zh: n. 母亲
+- word: motorcycle
+  difficulty: 3
+  translations:
+    zh: n. 摩托车
+- word: mountain
+  difficulty: 3
+  translations:
+    zh: n. 山；山脉
+- word: mouse
+  difficulty: 2
+  translations:
+    zh: n. 老鼠；(计算机)鼠标 (复 mice)
+- word: mouth
+  difficulty: 2
+  translations:
+    zh: n. 嘴，口
+- word: move
+  difficulty: 1
+  translations:
+    zh: v. 移动；搬动；搬家；感动
+- word: movie
+  difficulty: 2
+  translations:
+    zh: n. 电影
+- word: mr
+  difficulty: 1
+  translations:
+    zh: n. 先生
+- word: mrs
+  difficulty: 1
+  translations:
+    zh: n. 夫人，太太
+- word: much
+  difficulty: 1
+  translations:
+    zh: adj. (修饰不可数名词)许多的，大量的 (more, most) adv. 非常；更加 n. (表示不可数名词)许多
+- word: mum
+  difficulty: 1
+  translations:
+    zh: n. (口语)妈妈
+- word: museum
+  difficulty: 2
+  translations:
+    zh: n. 博物馆
+- word: mushroom
+  difficulty: 3
+  translations:
+    zh: n. 蘑菇
+- word: music
+  difficulty: 2
+  translations:
+    zh: n. 音乐；乐曲
+- word: must
+  difficulty: 1
+  translations:
+    zh: aux. v. 必须；需要；应当；必定是，一定
+- word: name
+  difficulty: 1
+  translations:
+    zh: n. 名字；姓名；名称 v. 命名，名叫
+- word: narrow
+  difficulty: 2
+  translations:
+    zh: adj. 狭窄的
+- word: nation
+  difficulty: 2
+  translations:
+    zh: n. 民族；国家
+- word: national
+  difficulty: 3
+  translations:
+    zh: adj. 全国性的；国家的；民族的
+- word: nationality
+  difficulty: 3
+  translations:
+    zh: n. 国籍
+- word: native
+  difficulty: 2
+  translations:
+    zh: adj. 本地的；本国的；当地的 n. 本地人；本国人
+- word: natural
+  difficulty: 3
+  translations:
+    zh: adj. 自然的，天然的
+- word: nature
+  difficulty: 2
+  translations:
+    zh: n. 自然；本质
+- word: naughty
+  difficulty: 3
+  translations:
+    zh: adj. 顽皮的
+- word: near
+  difficulty: 1
+  translations:
+    zh: prep. 在……附近 adj. 近的，附近的 adv. 附近，邻近
+- word: nearby
+  difficulty: 2
+  translations:
+    zh: adj. 附近的 adv. 在附近
+- word: nearly
+  difficulty: 2
+  translations:
+    zh: adv. 将近；几乎；差不多
+- word: necessary
+  difficulty: 3
+  translations:
+    zh: adj. 必需的，必要的
+- word: need
+  difficulty: 1
+  translations:
+    zh: aux. v. 必须 v. 需要；必须 n. 需要，需求；必要
+- word: neighbour
+  difficulty: 3
+  translations:
+    zh: n. 邻居 (美 neighbor)
+- word: neighbourhood
+  difficulty: 3
+  translations:
+    zh: n. 邻近地区，街坊 (美 neighborhood)
+- word: neither
+  difficulty: 3
+  translations:
+    zh: pron. (两者)都不 adj. (两者)都不 adv. 也不 conj. 也不
+- word: nervous
+  difficulty: 3
+  translations:
+    zh: adj. 紧张的
+- word: net
+  difficulty: 1
+  translations:
+    zh: n. 网
+- word: network
+  difficulty: 3
+  translations:
+    zh: n. 网络；网络系统
+- word: never
+  difficulty: 2
+  translations:
+    zh: adv. 决不；从来没有
+- word: new
+  difficulty: 1
+  translations:
+    zh: adj. 新的；新鲜的
+- word: news
+  difficulty: 1
+  translations:
+    zh: n. 新闻；消息
+- word: newspaper
+  difficulty: 3
+  translations:
+    zh: n. 报纸
+- word: next
+  difficulty: 1
+  translations:
+    zh: adj. 最近的；紧挨着的；隔壁的；下一次的 adv. 最近地；然后；下一步
+- word: nice
+  difficulty: 1
+  translations:
+    zh: adj. 令人愉快的；好的；漂亮的
+- word: night
+  difficulty: 2
+  translations:
+    zh: n. 夜；夜间
+- word: nobody
+  difficulty: 2
+  translations:
+    zh: pron. 没有人，谁也不
+- word: noise
+  difficulty: 2
+  translations:
+    zh: n. 声音；噪声；响声
+- word: noisy
+  difficulty: 2
+  translations:
+    zh: adj. 嘈杂的；喧闹的
+- word: none
+  difficulty: 1
+  translations:
+    zh: pron. 没有任何东西；没有人
+- word: noodle
+  difficulty: 2
+  translations:
+    zh: n. 面条
+- word: nor
+  difficulty: 1
+  translations:
+    zh: conj. 也不
+- word: north
+  difficulty: 2
+  translations:
+    zh: adj. 北的；朝北的；北方的 n. 北；北方；北部
+- word: nose
+  difficulty: 1
+  translations:
+    zh: n. 鼻子
+- word: note
+  difficulty: 1
+  translations:
+    zh: n. 便条，笔记；钞票
+- word: nothing
+  difficulty: 3
+  translations:
+    zh: pron. 没有东西；没有什么
+- word: notice
+  difficulty: 2
+  translations:
+    zh: n. 布告；通知；注意 v. 注意，注意到
+- word: novel
+  difficulty: 2
+  translations:
+    zh: n. 小说
+- word: now
+  difficulty: 1
+  translations:
+    zh: adv. 现在
+- word: nowadays
+  difficulty: 3
+  translations:
+    zh: adv. 当今，现在
+- word: nowhere
+  difficulty: 3
+  translations:
+    zh: adv. 任何地方都不
+- word: number
+  difficulty: 2
+  translations:
+    zh: n. 数，数字；号码；数量
+- word: nurse
+  difficulty: 2
+  translations:
+    zh: n. 护士；保育员
+- word: obey
+  difficulty: 1
+  translations:
+    zh: v. 服从；顺从；听从
+- word: observe
+  difficulty: 3
+  translations:
+    zh: v. 观察；观测
+- word: occupation
+  difficulty: 3
+  translations:
+    zh: n. 职业
+- word: ocean
+  difficulty: 2
+  translations:
+    zh: n. 海洋
+- word: o’clock
+  difficulty: 3
+  translations:
+    zh: adv. ……点钟
+- word: of
+  difficulty: 1
+  translations:
+    zh: prep. (表示所属，数量，其中等)……的
+- word: 'off'
+  difficulty: 1
+  translations:
+    zh: adv. 离开，走开；断掉(水、电等)；完，光 prep. 脱离，(走)开；从……离开
+- word: offer
+  difficulty: 2
+  translations:
+    zh: n. & v. 提供
+- word: office
+  difficulty: 2
+  translations:
+    zh: n. 办公室
+- word: officer
+  difficulty: 3
+  translations:
+    zh: n. 官员，办事员
+- word: official
+  difficulty: 3
+  translations:
+    zh: n. (公司、团体或政府的)官员 adj. 官方的，政府的；官员的
+- word: often
+  difficulty: 2
+  translations:
+    zh: adv. 经常，常常
+- word: oil
+  difficulty: 1
+  translations:
+    zh: n. 油；石油
+- word: old
+  difficulty: 1
+  translations:
+    zh: adj. 年老的；古老的；旧的
+- word: olympic
+  difficulty: 3
+  translations:
+    zh: adj. 奥林匹克的 n. 奥林匹克(运动会)
+- word: 'on'
+  difficulty: 1
+  translations:
+    zh: prep. 在……之上；在……时刻；关于 adv. (穿，放……)上；(水、电等)接通；进行下去 adj. 在上映
+- word: once
+  difficulty: 1
+  translations:
+    zh: adv. & conj. & n. 一次，一度，从前
+- word: one
+  difficulty: 1
+  translations:
+    zh: pron. 一
+- word: online
+  difficulty: 2
+  translations:
+    zh: adj. 在线的 adv. 在线地
+- word: only
+  difficulty: 1
+  translations:
+    zh: adv. 只；只是；仅仅 adj. 唯一的，仅有的
+- word: onto
+  difficulty: 1
+  translations:
+    zh: prep. 到……上面
+- word: open
+  difficulty: 1
+  translations:
+    zh: v. 打开；张开；开办；开设 adj. 开着的，开口的；敞开的；营业中的
+- word: operate
+  difficulty: 3
+  translations:
+    zh: v. 动手术，开刀；操作；运转
+- word: operation
+  difficulty: 3
+  translations:
+    zh: n. 手术
+- word: opinion
+  difficulty: 3
+  translations:
+    zh: n. 看法，观点
+- word: opposite
+  difficulty: 3
+  translations:
+    zh: adj. & prep. 在……对面；相对的；对立的
+- word: or
+  difficulty: 1
+  translations:
+    zh: conj. 或者；还是；否则
+- word: orange
+  difficulty: 2
+  translations:
+    zh: n. 橘子，橙；橙色 adj. 橙色的
+- word: order
+  difficulty: 2
+  translations:
+    zh: n. 命令，指示；顺序 v. 命令；定购；点(菜、饮料等)
+- word: ordinary
+  difficulty: 3
+  translations:
+    zh: adj. 普通的，平常的
+- word: organization
+  difficulty: 3
+  translations:
+    zh: n. 组织，团体，机构
+- word: organize
+  difficulty: 3
+  translations:
+    zh: v. 组织
+- word: other
+  difficulty: 2
+  translations:
+    zh: adj. 其他的；另外的 pron. 别人；别的东西
+- word: ought
+  difficulty: 2
+  translations:
+    zh: aux. v. 应该，应当 (to)
+- word: out
+  difficulty: 1
+  translations:
+    zh: adv. 向外；在外；离开
+- word: outdoor
+  difficulty: 3
+  translations:
+    zh: adj. 室外的
+- word: outside
+  difficulty: 3
+  translations:
+    zh: prep. 在……外 adv. 在外面
+- word: oven
+  difficulty: 1
+  translations:
+    zh: n. 炉子；烤箱
+- word: over
+  difficulty: 1
+  translations:
+    zh: prep. 在……上方；越过；遍及；超过 adv. 结束；越过；翻转
+- word: own
+  difficulty: 1
+  translations:
+    zh: adj. 自己的 v. 拥有
+- word: owner
+  difficulty: 2
+  translations:
+    zh: n. 拥有者；物主
+- word: pacific
+  difficulty: 3
+  translations:
+    zh: n. 太平洋
+- word: pack
+  difficulty: 1
+  translations:
+    zh: n. 包 v. 打包
+- word: page
+  difficulty: 1
+  translations:
+    zh: n. 页；页码
+- word: pain
+  difficulty: 1
+  translations:
+    zh: n. 疼痛，疼
+- word: paint
+  difficulty: 2
+  translations:
+    zh: v. 油漆，粉刷；绘画 n. 油漆；涂料；颜料
+- word: painting
+  difficulty: 3
+  translations:
+    zh: n. 画，油画，水彩画
+- word: pair
+  difficulty: 1
+  translations:
+    zh: n. 一双；一对
+- word: palace
+  difficulty: 2
+  translations:
+    zh: n. 宫；宫殿
+- word: pale
+  difficulty: 1
+  translations:
+    zh: adj. 苍白的，灰白的
+- word: panda
+  difficulty: 2
+  translations:
+    zh: n. 熊猫
+- word: paper
+  difficulty: 2
+  translations:
+    zh: n. (不可数)纸；(可数)报纸；考卷；文件
+- word: parent
+  difficulty: 2
+  translations:
+    zh: n. 父(母)，(复数)双亲
+- word: paris
+  difficulty: 2
+  translations:
+    zh: n. (法国首都)巴黎
+- word: park
+  difficulty: 1
+  translations:
+    zh: n. 公园 v. 停放(车辆等)
+- word: part
+  difficulty: 1
+  translations:
+    zh: n. 部分；角色；部件；零件
+- word: partner
+  difficulty: 3
+  translations:
+    zh: n. 搭档，合作者
+- word: party
+  difficulty: 2
+  translations:
+    zh: n. 聚会，晚会；政党；党派
+- word: pass
+  difficulty: 1
+  translations:
+    zh: v. 传，递；经过，路过；通过
+- word: passage
+  difficulty: 3
+  translations:
+    zh: n. (文章等的)一节，一段；通道
+- word: passenger
+  difficulty: 3
+  translations:
+    zh: n. 乘客；旅客
+- word: passport
+  difficulty: 3
+  translations:
+    zh: n. 护照
+- word: past
+  difficulty: 1
+  translations:
+    zh: prep. (指时间等)过……；走过某处 n. 过去；昔日；往事
+- word: patient
+  difficulty: 3
+  translations:
+    zh: n. 病人 adj. 耐心的
+- word: pay
+  difficulty: 1
+  translations:
+    zh: v. 付钱，给……报酬 (paid，paid) n. 工资
+- word: peace
+  difficulty: 2
+  translations:
+    zh: n. 和平
+- word: pear
+  difficulty: 1
+  translations:
+    zh: n. 梨
+- word: pearl
+  difficulty: 2
+  translations:
+    zh: n. 珍珠
+- word: pen
+  difficulty: 1
+  translations:
+    zh: n. 钢笔；笔
+- word: pencil
+  difficulty: 2
+  translations:
+    zh: n. 铅笔
+- word: people
+  difficulty: 2
+  translations:
+    zh: n. 人；人们；人民
+- word: per
+  difficulty: 1
+  translations:
+    zh: prep. 每，每一
+- word: percent
+  difficulty: 3
+  translations:
+    zh: n. 百分比
+- word: perfect
+  difficulty: 3
+  translations:
+    zh: adj. 完美的；极好的
+- word: performance
+  difficulty: 3
+  translations:
+    zh: n. 表演，演出；行动
+- word: perhaps
+  difficulty: 3
+  translations:
+    zh: adv. 可能，也许
+- word: person
+  difficulty: 2
+  translations:
+    zh: n. 人
+- word: personal
+  difficulty: 3
+  translations:
+    zh: adj. 个人的；私人的
+- word: pet
+  difficulty: 1
+  translations:
+    zh: n. 宠物
+- word: phone
+  difficulty: 2
+  translations:
+    zh: n. 电话，电话机 (=telephone) v. 打电话
+- word: photo
+  difficulty: 2
+  translations:
+    zh: n. 照片 (=photograph)
+- word: physical
+  difficulty: 3
+  translations:
+    zh: adj. 身体的；物理的
+- word: physics
+  difficulty: 3
+  translations:
+    zh: n. 物理(学)
+- word: piano
+  difficulty: 2
+  translations:
+    zh: n. 钢琴
+- word: pick
+  difficulty: 1
+  translations:
+    zh: v. 拾起；摘；采集；挑选
+- word: picnic
+  difficulty: 2
+  translations:
+    zh: n. 野餐
+- word: picture
+  difficulty: 3
+  translations:
+    zh: n. 图片，画片，照片；影片
+- word: piece
+  difficulty: 2
+  translations:
+    zh: n. 一块(片，张，件，段……)；碎片；部件
+- word: pig
+  difficulty: 1
+  translations:
+    zh: n. 猪
+- word: pill
+  difficulty: 1
+  translations:
+    zh: n. 药丸
+- word: pilot
+  difficulty: 2
+  translations:
+    zh: n. 飞行员
+- word: pin
+  difficulty: 1
+  translations:
+    zh: v. 用针别 n. 针
+- word: pineapple
+  difficulty: 3
+  translations:
+    zh: n. 菠萝
+- word: pink
+  difficulty: 1
+  translations:
+    zh: adj. 粉红色的 n. 粉红
+- word: pioneer
+  difficulty: 3
+  translations:
+    zh: n. 先锋；开拓者
+- word: pity
+  difficulty: 1
+  translations:
+    zh: n. 怜悯；同情；可惜
+- word: pizza
+  difficulty: 2
+  translations:
+    zh: n. 比萨饼
+- word: place
+  difficulty: 2
+  translations:
+    zh: n. 地方；处所 v. 放置
+- word: plan
+  difficulty: 1
+  translations:
+    zh: n. & v. 计划，打算
+- word: plane
+  difficulty: 2
+  translations:
+    zh: n. 飞机
+- word: planet
+  difficulty: 2
+  translations:
+    zh: n. 行星
+- word: plant
+  difficulty: 2
+  translations:
+    zh: v. 种植；播种 n. 植物
+- word: plastic
+  difficulty: 3
+  translations:
+    zh: adj. 塑料的
+- word: plate
+  difficulty: 2
+  translations:
+    zh: n. 盘子；碟子；板；牌
+- word: platform
+  difficulty: 3
+  translations:
+    zh: n. 讲台；站台
+- word: play
+  difficulty: 1
+  translations:
+    zh: v. 玩；打(球)；演奏；扮演；播放 n. 玩耍；戏剧；剧本
+- word: player
+  difficulty: 2
+  translations:
+    zh: n. 运动员
+- word: playground
+  difficulty: 3
+  translations:
+    zh: n. 操场，运动场
+- word: pleasant
+  difficulty: 3
+  translations:
+    zh: adj. 令人愉快的，舒适的
+- word: please
+  difficulty: 2
+  translations:
+    zh: v. 请
+- word: pleased
+  difficulty: 3
+  translations:
+    zh: adj. 感到高兴的；感到满意的
+- word: pleasure
+  difficulty: 3
+  translations:
+    zh: n. 高兴；愉快
+- word: plenty
+  difficulty: 2
+  translations:
+    zh: n. 丰富，充足；大量
+- word: plus
+  difficulty: 1
+  translations:
+    zh: prep. 加，加上
+- word: pocket
+  difficulty: 2
+  translations:
+    zh: n. (衣服的)口袋
+- word: poem
+  difficulty: 1
+  translations:
+    zh: n. 诗
+- word: point
+  difficulty: 2
+  translations:
+    zh: v. 指；指向 n. 点；分数；小数点
+- word: pole
+  difficulty: 1
+  translations:
+    zh: n. 杆；极
+- word: policeman
+  difficulty: 3
+  translations:
+    zh: n. 警察 (复数 policemen)
+- word: polite
+  difficulty: 2
+  translations:
+    zh: adj. 有礼貌的
+- word: politely
+  difficulty: 3
+  translations:
+    zh: adv. 有礼貌地
+- word: politics
+  difficulty: 3
+  translations:
+    zh: n. 政治
+- word: pollute
+  difficulty: 3
+  translations:
+    zh: v. 污染，弄脏
+- word: pollution
+  difficulty: 3
+  translations:
+    zh: n. 污染
+- word: pool
+  difficulty: 1
+  translations:
+    zh: n. 水塘，水池
+- word: poor
+  difficulty: 1
+  translations:
+    zh: adj. 贫穷的；可怜的；不好的
+- word: popular
+  difficulty: 3
+  translations:
+    zh: adj. 流行的；大众的；受欢迎的 (=pop)
+- word: population
+  difficulty: 3
+  translations:
+    zh: n. 人口，人数
+- word: pork
+  difficulty: 1
+  translations:
+    zh: n. 猪肉
+- word: possible
+  difficulty: 3
+  translations:
+    zh: adj. 可能的，也许的
+- word: possibly
+  difficulty: 3
+  translations:
+    zh: adv. 可能地，也许
+- word: post
+  difficulty: 1
+  translations:
+    zh: n. 邮政，邮寄，邮件 v. 投寄；邮寄
+- word: postcard
+  difficulty: 3
+  translations:
+    zh: n. 明信片
+- word: poster
+  difficulty: 2
+  translations:
+    zh: n. 海报
+- word: postman
+  difficulty: 3
+  translations:
+    zh: n. 邮递员 (复数 postmen)
+- word: pot
+  difficulty: 1
+  translations:
+    zh: n. 锅；壶；罐
+- word: potato
+  difficulty: 2
+  translations:
+    zh: n. 土豆，马铃薯
+- word: pound
+  difficulty: 2
+  translations:
+    zh: n. 磅(重量单位)；英镑
+- word: power
+  difficulty: 2
+  translations:
+    zh: n. 电源；能源；动力；电力
+- word: powerful
+  difficulty: 3
+  translations:
+    zh: adj. 强大的
+- word: practice
+  difficulty: 3
+  translations:
+    zh: n. 练习；实践 v. (英 practise) 练习；实践
+- word: praise
+  difficulty: 2
+  translations:
+    zh: n. & v. 赞扬；表扬
+- word: precious
+  difficulty: 3
+  translations:
+    zh: adj. 宝贵的， 珍贵的
+- word: predict
+  difficulty: 3
+  translations:
+    zh: v. 预言；预料
+- word: prefer
+  difficulty: 2
+  translations:
+    zh: v. 宁愿(选择)，更喜欢
+- word: prepare
+  difficulty: 3
+  translations:
+    zh: v. 准备， 预备
+- word: present
+  difficulty: 3
+  translations:
+    zh: n. 礼物；赠品；现在 adj. 出现的，出席的
+- word: president
+  difficulty: 3
+  translations:
+    zh: n. 总统；主席
+- word: press
+  difficulty: 2
+  translations:
+    zh: v. 压，按
+- word: pretend
+  difficulty: 3
+  translations:
+    zh: v. 假装，装作
+- word: pretty
+  difficulty: 2
+  translations:
+    zh: adj. 漂亮的
+- word: prevent
+  difficulty: 3
+  translations:
+    zh: v. 防止，预防；阻止，阻挡
+- word: price
+  difficulty: 2
+  translations:
+    zh: n. 价格
+- word: primary
+  difficulty: 3
+  translations:
+    zh: adj. 初等的；初级的
+- word: print
+  difficulty: 2
+  translations:
+    zh: v. 打印，印刷
+- word: prison
+  difficulty: 2
+  translations:
+    zh: n. 监狱
+- word: private
+  difficulty: 3
+  translations:
+    zh: adj. 私人的；私有的
+- word: prize
+  difficulty: 2
+  translations:
+    zh: n. 奖赏，奖品
+- word: probably
+  difficulty: 3
+  translations:
+    zh: adv. 很可能地，大概，或许
+- word: problem
+  difficulty: 3
+  translations:
+    zh: n. 问题，难题，习题
+- word: process
+  difficulty: 3
+  translations:
+    zh: v. 处理；加工 n. 过程
+- word: produce
+  difficulty: 3
+  translations:
+    zh: v. 生产；产生；制造
+- word: product
+  difficulty: 3
+  translations:
+    zh: n. 产品
+- word: professional
+  difficulty: 3
+  translations:
+    zh: adj. 职业的；专业的
+- word: programme
+  difficulty: 3
+  translations:
+    zh: n. 节目；项目 (美 program)
+- word: progress
+  difficulty: 3
+  translations:
+    zh: n. 进步，进展
+- word: project
+  difficulty: 3
+  translations:
+    zh: n. 工程；课程；作业；项目；规划
+- word: promise
+  difficulty: 3
+  translations:
+    zh: n. & v. 答应；承诺
+- word: pronounce
+  difficulty: 3
+  translations:
+    zh: v. 发音
+- word: properly
+  difficulty: 3
+  translations:
+    zh: adv. 恰当地，合适地
+- word: protect
+  difficulty: 3
+  translations:
+    zh: v. 保护
+- word: proud
+  difficulty: 2
+  translations:
+    zh: adj. 自豪的；骄傲的
+- word: prove
+  difficulty: 2
+  translations:
+    zh: v. 证明
+- word: proverb
+  difficulty: 3
+  translations:
+    zh: n. 谚语，格言
+- word: provide
+  difficulty: 3
+  translations:
+    zh: v. 提供
+- word: public
+  difficulty: 2
+  translations:
+    zh: adj. 公共的，公众的 n. 公众
+- word: publish
+  difficulty: 3
+  translations:
+    zh: v. 出版
+- word: pull
+  difficulty: 1
+  translations:
+    zh: v. 拉；拖；拔
+- word: purpose
+  difficulty: 3
+  translations:
+    zh: n. 目的；用途
+- word: push
+  difficulty: 1
+  translations:
+    zh: n. & v. 推
+- word: put
+  difficulty: 1
+  translations:
+    zh: v. 放；摆 (put，put)
+- word: quality
+  difficulty: 3
+  translations:
+    zh: n. 质量
+- word: quarter
+  difficulty: 3
+  translations:
+    zh: n. 四分之一；一刻钟
+- word: queen
+  difficulty: 2
+  translations:
+    zh: n. 皇后，女王
+- word: question
+  difficulty: 3
+  translations:
+    zh: n. 问题
+- word: quick
+  difficulty: 2
+  translations:
+    zh: adj. 快的；敏捷的；迅速的
+- word: quickly
+  difficulty: 3
+  translations:
+    zh: adv. 快地；迅速地
+- word: quiet
+  difficulty: 2
+  translations:
+    zh: adj. 安静的
+- word: quietly
+  difficulty: 3
+  translations:
+    zh: adv. 安静地
+- word: quite
+  difficulty: 2
+  translations:
+    zh: adv. 完全；十分；相当
+- word: quiz
+  difficulty: 1
+  translations:
+    zh: n. 测验
+- word: race
+  difficulty: 1
+  translations:
+    zh: v. 比赛；赛跑 n. 赛跑
+- word: radio
+  difficulty: 2
+  translations:
+    zh: n. 无线电；收音机
+- word: railway
+  difficulty: 3
+  translations:
+    zh: n. 铁路；铁道
+- word: rain
+  difficulty: 1
+  translations:
+    zh: n. 雨；雨水 v. 下雨
+- word: rainy
+  difficulty: 2
+  translations:
+    zh: adj. 有雨的；多雨的
+- word: raise
+  difficulty: 2
+  translations:
+    zh: v. 举起，使升高；饲养，抚养；筹钱
+- word: rarely
+  difficulty: 2
+  translations:
+    zh: adv. 罕有；很少；不常
+- word: rather
+  difficulty: 2
+  translations:
+    zh: adv. 相当，颇；宁可
+- word: reach
+  difficulty: 2
+  translations:
+    zh: v. 到达
+- word: read
+  difficulty: 1
+  translations:
+    zh: v. 读；朗读 (read, read)
+- word: ready
+  difficulty: 2
+  translations:
+    zh: adj. 准备好的；乐于
+- word: real
+  difficulty: 1
+  translations:
+    zh: adj. 真实的，确实的；真正的
+- word: realize
+  difficulty: 3
+  translations:
+    zh: v. 认识到；实现
+- word: really
+  difficulty: 2
+  translations:
+    zh: adv. 真正地；确实
+- word: reason
+  difficulty: 2
+  translations:
+    zh: n. 理由；原因
+- word: rebuild
+  difficulty: 3
+  translations:
+    zh: v. 重建
+- word: receive
+  difficulty: 3
+  translations:
+    zh: v. 收到，得到
+- word: recent
+  difficulty: 2
+  translations:
+    zh: adj. 近来的，最近的
+- word: recently
+  difficulty: 3
+  translations:
+    zh: adv. 最近，近来
+- word: recognize
+  difficulty: 3
+  translations:
+    zh: v. 辨认出；认识
+- word: record
+  difficulty: 2
+  translations:
+    zh: n. 记录；唱片 v. 录制，录音；记录
+- word: recycle
+  difficulty: 3
+  translations:
+    zh: v. 回收利用；使再循环
+- word: red
+  difficulty: 1
+  translations:
+    zh: adj. 红色的 n. 红色
+- word: reduce
+  difficulty: 2
+  translations:
+    zh: v. 减少；缩减
+- word: reference
+  difficulty: 3
+  translations:
+    zh: n. 参考
+- word: refuse
+  difficulty: 2
+  translations:
+    zh: v. 拒绝；不愿
+- word: regular
+  difficulty: 3
+  translations:
+    zh: adj. 规则的，经常
+- word: relationship
+  difficulty: 3
+  translations:
+    zh: n. 关系
+- word: relative
+  difficulty: 3
+  translations:
+    zh: n. 亲属
+- word: relax
+  difficulty: 2
+  translations:
+    zh: v. (使)放松，轻松
+- word: release
+  difficulty: 3
+  translations:
+    zh: n. & v. 释放，排放；发行，发表
+- word: rely
+  difficulty: 1
+  translations:
+    zh: v. 依靠
+- word: remember
+  difficulty: 3
+  translations:
+    zh: v. 记得；想起
+- word: remind
+  difficulty: 2
+  translations:
+    zh: v. 提醒
+- word: repair
+  difficulty: 2
+  translations:
+    zh: n. & v. 修理
+- word: repeat
+  difficulty: 2
+  translations:
+    zh: v. 重复
+- word: reply
+  difficulty: 2
+  translations:
+    zh: n. & v. 回答，答复
+- word: report
+  difficulty: 2
+  translations:
+    zh: n. 报道；报告；成绩单 v. 报告；汇报
+- word: reporter
+  difficulty: 3
+  translations:
+    zh: n. 记者
+- word: republic
+  difficulty: 3
+  translations:
+    zh: n. 共和国
+- word: require
+  difficulty: 3
+  translations:
+    zh: v. 需求；要求
+- word: research
+  difficulty: 3
+  translations:
+    zh: n. 研究；调查
+- word: resource
+  difficulty: 3
+  translations:
+    zh: n. 资源
+- word: respect
+  difficulty: 3
+  translations:
+    zh: n. & v. 尊敬，尊重
+- word: response
+  difficulty: 3
+  translations:
+    zh: n. 响应；反应；作答
+- word: responsible
+  difficulty: 3
+  translations:
+    zh: adj. 负责的；有责任的
+- word: responsibility
+  difficulty: 3
+  translations:
+    zh: n. 责任，职责，责任心
+- word: rest
+  difficulty: 1
+  translations:
+    zh: n. 休息；剩余部分，其余的人(物) v. 休息，歇息
+- word: restaurant
+  difficulty: 3
+  translations:
+    zh: n. 饭馆；饭店
+- word: result
+  difficulty: 2
+  translations:
+    zh: n. 结果；成果
+- word: retired
+  difficulty: 3
+  translations:
+    zh: adj. 退休的
+- word: return
+  difficulty: 2
+  translations:
+    zh: v. 回来；返回；归还；偿还
+- word: reuse
+  difficulty: 2
+  translations:
+    zh: v. 再利用
+- word: review
+  difficulty: 2
+  translations:
+    zh: n. & v. 复习；评论
+- word: rice
+  difficulty: 1
+  translations:
+    zh: n. 稻；米；米饭
+- word: rich
+  difficulty: 1
+  translations:
+    zh: adj. 富裕的，有钱的；味道浓的；重油的
+- word: rid
+  difficulty: 1
+  translations:
+    zh: v. 使摆脱
+- word: ride
+  difficulty: 1
+  translations:
+    zh: v. 骑(马、自行车等) (rode, ridden) n. 乘车旅行
+- word: right
+  difficulty: 2
+  translations:
+    zh: adj. 对；正确的；恰当的；右边的 adv. 正确地；恰恰；向右，在右边 n. 右；权利
+- word: ring
+  difficulty: 1
+  translations:
+    zh: v. (钟、铃等)响；摇铃；打电话 (rang, rung) n. 打电话；铃声；环形物
+- word: rise
+  difficulty: 1
+  translations:
+    zh: v. 上升，上涨；起立
+- word: river
+  difficulty: 2
+  translations:
+    zh: n. 江；河
+- word: road
+  difficulty: 1
+  translations:
+    zh: n. 路；道路
+- word: roast
+  difficulty: 2
+  translations:
+    zh: v. 烤(肉)
+- word: robot
+  difficulty: 2
+  translations:
+    zh: n. 机器人
+- word: rock
+  difficulty: 1
+  translations:
+    zh: n. 岩石
+- word: rocket
+  difficulty: 2
+  translations:
+    zh: n. 火箭
+- word: role
+  difficulty: 1
+  translations:
+    zh: n. 角色
+- word: room
+  difficulty: 1
+  translations:
+    zh: n. 房间，室；空间；地方
+- word: root
+  difficulty: 1
+  translations:
+    zh: n. 根；根源；起源
+- word: rope
+  difficulty: 1
+  translations:
+    zh: n. 绳子
+- word: rose
+  difficulty: 1
+  translations:
+    zh: n. 玫瑰花
+- word: rough
+  difficulty: 2
+  translations:
+    zh: adj. 粗糙的；不平的；风浪急的
+- word: round
+  difficulty: 2
+  translations:
+    zh: adj. 圆的；球形的 adv. 环绕地；在周围 prep. 环绕一周，围着
+- word: row
+  difficulty: 1
+  translations:
+    zh: n. (一)排，(一)行
+- word: rubbish
+  difficulty: 3
+  translations:
+    zh: n. 垃圾；废物
+- word: rude
+  difficulty: 1
+  translations:
+    zh: adj. 无理的，粗鲁的
+- word: rule
+  difficulty: 1
+  translations:
+    zh: n. 规则；规定 v. 统治
+- word: run
+  difficulty: 1
+  translations:
+    zh: v. 跑，奔跑；经营，管理 (ran, run) n. 跑，奔跑
+- word: rush
+  difficulty: 1
+  translations:
+    zh: v. 冲，奔跑
+- word: sad
+  difficulty: 1
+  translations:
+    zh: adj. 悲伤的
+- word: sadly
+  difficulty: 2
+  translations:
+    zh: adv. 悲哀地，忧愁地，令人遗憾地；不幸地
+- word: safe
+  difficulty: 1
+  translations:
+    zh: adj. 安全的；平安的 n. 保险柜
+- word: safely
+  difficulty: 2
+  translations:
+    zh: adv. 安全地；平安地
+- word: safety
+  difficulty: 2
+  translations:
+    zh: n. 安全；平安
+- word: salad
+  difficulty: 2
+  translations:
+    zh: n. 色拉
+- word: salary
+  difficulty: 2
+  translations:
+    zh: n. 薪金，薪水
+- word: sale
+  difficulty: 1
+  translations:
+    zh: n. 卖，出售
+- word: salt
+  difficulty: 1
+  translations:
+    zh: n. 盐
+- word: salty
+  difficulty: 2
+  translations:
+    zh: adj. 咸的；含盐的
+- word: same
+  difficulty: 1
+  translations:
+    zh: adj. 同样的，同一的 pron. 同样的事
+- word: sandwich
+  difficulty: 3
+  translations:
+    zh: n. 三明治
+- word: satisfied
+  difficulty: 3
+  translations:
+    zh: adj. 满足的，满意的
+- word: satisfying
+  difficulty: 3
+  translations:
+    zh: adj. 令人满意的，令人满足的
+- word: sauce
+  difficulty: 2
+  translations:
+    zh: n. 酱汁；调味汁
+- word: save
+  difficulty: 1
+  translations:
+    zh: v. 救，挽救；节省
+- word: say
+  difficulty: 1
+  translations:
+    zh: v. 说，讲 (said, said)
+- word: saying
+  difficulty: 2
+  translations:
+    zh: n. 谚语，俗语；格言
+- word: schedule
+  difficulty: 3
+  translations:
+    zh: n. 时间表
+- word: school
+  difficulty: 2
+  translations:
+    zh: n. 学校
+- word: science
+  difficulty: 3
+  translations:
+    zh: n. 科学，自然科学
+- word: scientist
+  difficulty: 3
+  translations:
+    zh: n. 科学家
+- word: score
+  difficulty: 2
+  translations:
+    zh: n. 得分；分数
+- word: screen
+  difficulty: 2
+  translations:
+    zh: n. 屏幕；荧光屏
+- word: sea
+  difficulty: 1
+  translations:
+    zh: n. 海，海洋
+- word: seafood
+  difficulty: 3
+  translations:
+    zh: n. 海鲜
+- word: search
+  difficulty: 2
+  translations:
+    zh: n. & v. 搜寻；搜查
+- word: seaside
+  difficulty: 3
+  translations:
+    zh: n. 海滨
+- word: season
+  difficulty: 2
+  translations:
+    zh: n. 季；季节
+- word: seat
+  difficulty: 1
+  translations:
+    zh: n. 座位
+- word: second
+  difficulty: 2
+  translations:
+    zh: n. 第二个；秒 adj. 第二位的 adv. 第二位；其次
+- word: secondary
+  difficulty: 3
+  translations:
+    zh: adj. 中等的；第二的
+- word: secret
+  difficulty: 2
+  translations:
+    zh: n. 秘密
+- word: secretary
+  difficulty: 3
+  translations:
+    zh: n. 秘书
+- word: section
+  difficulty: 3
+  translations:
+    zh: n. 部分；部门；栏目
+- word: see
+  difficulty: 1
+  translations:
+    zh: v. 看见，看到；领会，理解；拜访，会见 (saw, seen)
+- word: seed
+  difficulty: 1
+  translations:
+    zh: n. 种子
+- word: seem
+  difficulty: 1
+  translations:
+    zh: v. 似乎，好像
+- word: seldom
+  difficulty: 2
+  translations:
+    zh: adv. 很少，不常
+- word: select
+  difficulty: 2
+  translations:
+    zh: v. 选择，挑选，选拔
+- word: sell
+  difficulty: 1
+  translations:
+    zh: v. 卖；销售 (sold, sold)
+- word: send
+  difficulty: 1
+  translations:
+    zh: v. 打发，派遣；送，邮寄 (sent, sent)
+- word: senior
+  difficulty: 2
+  translations:
+    zh: adj. 年长的；高年级的；高级的
+- word: sense
+  difficulty: 2
+  translations:
+    zh: n. 感觉；意识；感官
+- word: sentence
+  difficulty: 3
+  translations:
+    zh: n. 句子
+- word: serious
+  difficulty: 3
+  translations:
+    zh: adj. 严肃的；严重的；认真的
+- word: seriously
+  difficulty: 3
+  translations:
+    zh: adj. 严肃地；严重地；认真地
+- word: serve
+  difficulty: 2
+  translations:
+    zh: v. 招待(顾客等)；为……服务
+- word: service
+  difficulty: 3
+  translations:
+    zh: n. 服务；公用事业
+- word: set
+  difficulty: 1
+  translations:
+    zh: v. 释放，安置；树立(榜样)；创造(纪录) (set, set)
+- word: settle
+  difficulty: 2
+  translations:
+    zh: v. 安家，定居；解决
+- word: several
+  difficulty: 3
+  translations:
+    zh: adj. 几个，数个
+- word: shake
+  difficulty: 2
+  translations:
+    zh: v. 握(手)，摇(头)；使震动 (shook, shaken)
+- word: shall
+  difficulty: 2
+  translations:
+    zh: aux. v. (表示将来)将要，会；(表示征求意见)……好吗 (should)
+- word: shame
+  difficulty: 2
+  translations:
+    zh: n. 遗憾的事；羞愧
+- word: shape
+  difficulty: 2
+  translations:
+    zh: n. 形状；外形；样子
+- word: share
+  difficulty: 2
+  translations:
+    zh: v. 分享；共同使用
+- word: sheep
+  difficulty: 2
+  translations:
+    zh: n. (绵)羊 (复 sheep)
+- word: shelf
+  difficulty: 2
+  translations:
+    zh: n. 架子；搁板 (复 shelves)
+- word: shine
+  difficulty: 2
+  translations:
+    zh: v. 发光；照耀；使发光 (shone, shone)
+- word: ship
+  difficulty: 1
+  translations:
+    zh: n. 船，轮船
+- word: shirt
+  difficulty: 2
+  translations:
+    zh: n. 男衬衫
+- word: shoe
+  difficulty: 1
+  translations:
+    zh: n. 鞋
+- word: shop
+  difficulty: 1
+  translations:
+    zh: n. 店铺 v. 购物
+- word: short
+  difficulty: 2
+  translations:
+    zh: adj. 短的；矮的；短缺的
+- word: should
+  difficulty: 2
+  translations:
+    zh: aux. v. 应当，应该，会 (shall 的过去时态)
+- word: shout
+  difficulty: 2
+  translations:
+    zh: n. & v. 喊；高声呼喊
+- word: show
+  difficulty: 1
+  translations:
+    zh: v. 给……看；出示；显示；告知；表明 (showed, shown) n. 展示；演出；节目；展览会
+- word: shower
+  difficulty: 2
+  translations:
+    zh: n. 阵雨；淋浴
+- word: shut
+  difficulty: 1
+  translations:
+    zh: v. 关上，封闭 (shut, shut)
+- word: shy
+  difficulty: 1
+  translations:
+    zh: adj. 害羞的
+- word: sick
+  difficulty: 1
+  translations:
+    zh: adj. 有病的，患病的；(想)呕吐的；恶心的
+- word: side
+  difficulty: 1
+  translations:
+    zh: n. 边，旁边；面，侧面
+- word: sight
+  difficulty: 2
+  translations:
+    zh: n. 风景；视力
+- word: sightseeing
+  difficulty: 3
+  translations:
+    zh: n. 游览，观光
+- word: sign
+  difficulty: 1
+  translations:
+    zh: n. 符号，标记 v. 签名，署名
+- word: signal
+  difficulty: 2
+  translations:
+    zh: n. 信号；手势
+- word: silent
+  difficulty: 2
+  translations:
+    zh: adj. 静的，无声的
+- word: silk
+  difficulty: 1
+  translations:
+    zh: n. 丝，丝绸
+- word: silly
+  difficulty: 2
+  translations:
+    zh: adj. 傻的，愚蠢的
+- word: similar
+  difficulty: 3
+  translations:
+    zh: adj. 相似的，像
+- word: simple
+  difficulty: 2
+  translations:
+    zh: adj. 简单的，简易的
+- word: since
+  difficulty: 2
+  translations:
+    zh: prep. 从……以来；自从 conj. 从……以来；由于，既然
+- word: sing
+  difficulty: 1
+  translations:
+    zh: v. 唱，唱歌
+- word: singer
+  difficulty: 2
+  translations:
+    zh: n. 歌手；歌唱家
+- word: single
+  difficulty: 2
+  translations:
+    zh: adj. 单一的，单个的；单身的
+- word: sir
+  difficulty: 1
+  translations:
+    zh: n. 先生；阁下
+- word: sister
+  difficulty: 2
+  translations:
+    zh: n. 姐；妹
+- word: sit
+  difficulty: 1
+  translations:
+    zh: v. 坐 (sat, sat)
+- word: situation
+  difficulty: 3
+  translations:
+    zh: n. 形势，情况；场面
+- word: size
+  difficulty: 1
+  translations:
+    zh: n. 尺寸；大小
+- word: skate
+  difficulty: 2
+  translations:
+    zh: v. 溜冰
+- word: skill
+  difficulty: 2
+  translations:
+    zh: n. 技能，技巧
+- word: skin
+  difficulty: 1
+  translations:
+    zh: n. 皮肤
+- word: skirt
+  difficulty: 2
+  translations:
+    zh: n. 女裙
+- word: sky
+  difficulty: 1
+  translations:
+    zh: n. 天空
+- word: sleep
+  difficulty: 2
+  translations:
+    zh: v. 睡觉 (slept, slept) n. 睡眠
+- word: slow
+  difficulty: 1
+  translations:
+    zh: adj. 慢慢的，缓慢的
+- word: slowly
+  difficulty: 2
+  translations:
+    zh: adv. 慢慢地，缓慢地
+- word: small
+  difficulty: 2
+  translations:
+    zh: adj. 小的；少的
+- word: smart
+  difficulty: 2
+  translations:
+    zh: adj. 灵巧的，聪明的；智能的
+- word: smell
+  difficulty: 2
+  translations:
+    zh: v. 嗅；闻到 (smelt, smelt) n. 气味
+- word: smile
+  difficulty: 2
+  translations:
+    zh: n. & v. 微笑
+- word: smoke
+  difficulty: 2
+  translations:
+    zh: n. 烟 v. 冒烟；吸烟
+- word: snack
+  difficulty: 2
+  translations:
+    zh: n. 小吃
+- word: snow
+  difficulty: 1
+  translations:
+    zh: n. 雪 v. 下雪
+- word: snowy
+  difficulty: 2
+  translations:
+    zh: adj. 下雪的；多雪的
+- word: so
+  difficulty: 1
+  translations:
+    zh: adv. 如此，这么；也，同样 conj. 因此，所以；为的是，以便
+- word: society
+  difficulty: 3
+  translations:
+    zh: n. 社会
+- word: soft
+  difficulty: 1
+  translations:
+    zh: adj. 软的，柔和的
+- word: softly
+  difficulty: 2
+  translations:
+    zh: adv. 温柔地
+- word: soldier
+  difficulty: 3
+  translations:
+    zh: n. 士兵；战士
+- word: solution
+  difficulty: 3
+  translations:
+    zh: n. 解决方法；解答
+- word: solve
+  difficulty: 2
+  translations:
+    zh: v. 解决，解答
+- word: some
+  difficulty: 1
+  translations:
+    zh: adj. 一些，若干；几个；某一 pron. 若干，一些
+- word: somebody
+  difficulty: 3
+  translations:
+    zh: pron. 某人
+- word: someone
+  difficulty: 3
+  translations:
+    zh: pron. 某人
+- word: something
+  difficulty: 3
+  translations:
+    zh: pron. 某事；某物
+- word: sometimes
+  difficulty: 3
+  translations:
+    zh: adv. 有时
+- word: son
+  difficulty: 1
+  translations:
+    zh: n. 儿子
+- word: song
+  difficulty: 1
+  translations:
+    zh: n. 歌唱；歌曲
+- word: soon
+  difficulty: 1
+  translations:
+    zh: adv. 不久；很快；一会儿
+- word: sorry
+  difficulty: 2
+  translations:
+    zh: adj. 对不起的；抱歉的；难过的
+- word: sound
+  difficulty: 2
+  translations:
+    zh: n. 声音 v. 听起来；发出声音
+- word: soup
+  difficulty: 1
+  translations:
+    zh: n. 汤
+- word: south
+  difficulty: 2
+  translations:
+    zh: n. 南；南方；南部 adj. 南(方)的；向南的
+- word: space
+  difficulty: 2
+  translations:
+    zh: n. 空间；太空
+- word: spaceship
+  difficulty: 3
+  translations:
+    zh: n. 宇宙飞船
+- word: spare
+  difficulty: 2
+  translations:
+    zh: adj. 空闲的；多余的，剩余的
+- word: speak
+  difficulty: 2
+  translations:
+    zh: v. 说，讲；谈话；发言 (spoke, spoken)
+- word: special
+  difficulty: 3
+  translations:
+    zh: adj. 特别的，专门的
+- word: speech
+  difficulty: 2
+  translations:
+    zh: n. 演讲，说话
+- word: speed
+  difficulty: 2
+  translations:
+    zh: n. 速度 v. (使)加速
+- word: spend
+  difficulty: 2
+  translations:
+    zh: v. 度过；花费(钱、时间等)
+- word: spoon
+  difficulty: 2
+  translations:
+    zh: n. 调羹
+- word: sport
+  difficulty: 2
+  translations:
+    zh: n. 体育运动；锻炼
+- word: spread
+  difficulty: 2
+  translations:
+    zh: v. 延伸；展开 (spread, spread)
+- word: spring
+  difficulty: 2
+  translations:
+    zh: n. 春天，春季
+- word: square
+  difficulty: 2
+  translations:
+    zh: n. 广场 adj. 平方的；方形的
+- word: staff
+  difficulty: 2
+  translations:
+    zh: n. 全体职员
+- word: stamp
+  difficulty: 2
+  translations:
+    zh: n. 邮票
+- word: stand
+  difficulty: 2
+  translations:
+    zh: v. 站；起立 (stood, stood)
+- word: star
+  difficulty: 1
+  translations:
+    zh: n. 星，恒星
+- word: start
+  difficulty: 2
+  translations:
+    zh: v. 开始；着手；出发 n. 开端，开始
+- word: state
+  difficulty: 2
+  translations:
+    zh: n. 状态；情形；国家，(美国的)州
+- word: station
+  difficulty: 3
+  translations:
+    zh: n. 车站；电台
+- word: stay
+  difficulty: 1
+  translations:
+    zh: n. & v. 停留，逗留，呆 v. 保持
+- word: steak
+  difficulty: 2
+  translations:
+    zh: n. 牛排
+- word: steal
+  difficulty: 2
+  translations:
+    zh: v. 偷， 窃取 (stole, stolen)
+- word: steam
+  difficulty: 2
+  translations:
+    zh: n. 汽；水蒸气
+- word: step
+  difficulty: 1
+  translations:
+    zh: n. 脚步，台阶 v. 走；跨步
+- word: stick
+  difficulty: 2
+  translations:
+    zh: n. 木棒(棍)，枝条 v. (stuck, stuck) 粘住，钉住；坚持
+- word: still
+  difficulty: 2
+  translations:
+    zh: adv. 仍然，还 adj. 不动的，平静的
+- word: stocking
+  difficulty: 3
+  translations:
+    zh: n. 长筒袜
+- word: stomachache
+  difficulty: 3
+  translations:
+    zh: n. 胃疼
+- word: stone
+  difficulty: 2
+  translations:
+    zh: n. 石头，石料
+- word: stop
+  difficulty: 1
+  translations:
+    zh: v. 停，停止；阻止 n. 停；(停车)站
+- word: store
+  difficulty: 2
+  translations:
+    zh: n. 商店 v. 储藏，存储
+- word: storm
+  difficulty: 2
+  translations:
+    zh: n. 风暴，暴(风)雨(雪)
+- word: story
+  difficulty: 2
+  translations:
+    zh: n. 故事，小说
+- word: straight
+  difficulty: 3
+  translations:
+    zh: adj. 一直的，直的 adv. 一直地，直地
+- word: strange
+  difficulty: 3
+  translations:
+    zh: adj. 奇怪的，奇特的；陌生的
+- word: strawberry
+  difficulty: 3
+  translations:
+    zh: n. 草莓
+- word: street
+  difficulty: 2
+  translations:
+    zh: n. 街；街道
+- word: stress
+  difficulty: 2
+  translations:
+    zh: n. 压力；紧张；强调 v. 加压力于；使紧张；强调
+- word: strict
+  difficulty: 2
+  translations:
+    zh: adj. 严格的；严密的
+- word: strike
+  difficulty: 2
+  translations:
+    zh: v. 敲，打击， 侵袭；(钟)鸣 (struck, struck/stricken)
+- word: strong
+  difficulty: 2
+  translations:
+    zh: adj. 强(壮)的；坚固的；强烈的；坚强的
+- word: stuck
+  difficulty: 2
+  translations:
+    zh: v. stick 的过去式及过去分词 adj. 被卡住的，被困住的
+- word: student
+  difficulty: 3
+  translations:
+    zh: n. 学生
+- word: study
+  difficulty: 2
+  translations:
+    zh: v. 学习；研究 n. 学习；研究；书房
+- word: stupid
+  difficulty: 2
+  translations:
+    zh: adj. 愚蠢的，笨的
+- word: style
+  difficulty: 2
+  translations:
+    zh: n. 风格；方式；类型
+- word: subject
+  difficulty: 3
+  translations:
+    zh: n. 题目；主题；学科；主语；主体
+- word: succeed
+  difficulty: 3
+  translations:
+    zh: v. 获得成功，达到目的
+- word: success
+  difficulty: 3
+  translations:
+    zh: n. 成功
+- word: successful
+  difficulty: 3
+  translations:
+    zh: adj. 成功的
+- word: such
+  difficulty: 1
+  translations:
+    zh: adj. 这样的，那样的 pron. (泛指)人，事物
+- word: suddenly
+  difficulty: 3
+  translations:
+    zh: adv. 突然地
+- word: suffer
+  difficulty: 2
+  translations:
+    zh: v. 受苦；遭受
+- word: sugar
+  difficulty: 2
+  translations:
+    zh: n. 糖
+- word: suggest
+  difficulty: 3
+  translations:
+    zh: v. 建议；提议
+- word: suggestion
+  difficulty: 3
+  translations:
+    zh: n. 建议，提议
+- word: summer
+  difficulty: 2
+  translations:
+    zh: n. 夏天，夏季
+- word: sun
+  difficulty: 1
+  translations:
+    zh: n. 太阳；阳光
+- word: sunny
+  difficulty: 2
+  translations:
+    zh: adj. 阳光充足的，晴朗的
+- word: super
+  difficulty: 2
+  translations:
+    zh: adj. 超级的；极好的
+- word: supermarket
+  difficulty: 3
+  translations:
+    zh: n. 超级市场
+- word: supper
+  difficulty: 2
+  translations:
+    zh: n. 晚餐，晚饭
+- word: support
+  difficulty: 3
+  translations:
+    zh: vt. & n. 支持；赞助
+- word: suppose
+  difficulty: 3
+  translations:
+    zh: v. 猜想，假定，料想
+- word: sure
+  difficulty: 1
+  translations:
+    zh: adj. 确信的，肯定的，有把握的
+- word: surface
+  difficulty: 3
+  translations:
+    zh: n. 表面
+- word: surprise
+  difficulty: 3
+  translations:
+    zh: n. 惊奇，诧异 v. 使惊奇，使诧异
+- word: surprised
+  difficulty: 3
+  translations:
+    zh: adj. 感到惊奇的
+- word: survey
+  difficulty: 2
+  translations:
+    zh: n. & v. 调查
+- word: survive
+  difficulty: 3
+  translations:
+    zh: v. 幸存，活下来；存活；生还
+- word: sweep
+  difficulty: 2
+  translations:
+    zh: v. 扫除，扫 (swept, swept)
+- word: sweet
+  difficulty: 2
+  translations:
+    zh: adj. 甜的；可爱的 n. 甜食；糖果
+- word: swim
+  difficulty: 1
+  translations:
+    zh: v. & n. 游泳 (swam, swum)
+- word: system
+  difficulty: 2
+  translations:
+    zh: n. 体系；系统
+- word: table
+  difficulty: 2
+  translations:
+    zh: n. 桌子；表格
+- word: take
+  difficulty: 1
+  translations:
+    zh: v. 拿；拿走；做；吃，服用；乘坐(车、船)；(took，taken)花费(时间)；拍照
+- word: talent
+  difficulty: 2
+  translations:
+    zh: n. 才能；天才
+- word: talk
+  difficulty: 1
+  translations:
+    zh: n. & v. 谈话，讲话，演讲；交谈
+- word: tall
+  difficulty: 1
+  translations:
+    zh: adj. 高的
+- word: tap
+  difficulty: 1
+  translations:
+    zh: n. (自来水、煤气等的)龙头
+- word: tape
+  difficulty: 1
+  translations:
+    zh: n. 磁带；录音带
+- word: task
+  difficulty: 1
+  translations:
+    zh: n. 任务， 工作
+- word: taste
+  difficulty: 2
+  translations:
+    zh: v. 品尝， 尝味 n. 味道
+- word: taxi
+  difficulty: 1
+  translations:
+    zh: n. 出租汽车
+- word: tea
+  difficulty: 1
+  translations:
+    zh: n. 茶；茶叶
+- word: teach
+  difficulty: 2
+  translations:
+    zh: v. 教书，教 (taught, taught)
+- word: teacher
+  difficulty: 3
+  translations:
+    zh: n. 教师
+- word: team
+  difficulty: 1
+  translations:
+    zh: n. 队，组
+- word: tear
+  difficulty: 1
+  translations:
+    zh: n. 眼泪
+- word: technology
+  difficulty: 3
+  translations:
+    zh: n. 技术
+- word: teenager
+  difficulty: 3
+  translations:
+    zh: n. (13~19 岁的)青少年，十几岁的少年
+- word: telephone
+  difficulty: 3
+  translations:
+    zh: v. 打电话 n. 电话，电话机
+- word: television
+  difficulty: 3
+  translations:
+    zh: n. 电视 (TV)
+- word: tell
+  difficulty: 1
+  translations:
+    zh: v. 告诉；讲述；吩咐 (told, told)
+- word: temperature
+  difficulty: 3
+  translations:
+    zh: n. 温度
+- word: temple
+  difficulty: 2
+  translations:
+    zh: n. 庙宇，寺院
+- word: tennis
+  difficulty: 2
+  translations:
+    zh: n. 网球
+- word: term
+  difficulty: 1
+  translations:
+    zh: n. 学期
+- word: terrible
+  difficulty: 3
+  translations:
+    zh: n. 可怕的；糟糕的
+- word: test
+  difficulty: 1
+  translations:
+    zh: v. & n. 测试， 考查，试验
+- word: text
+  difficulty: 1
+  translations:
+    zh: n. 文本，课文
+- word: than
+  difficulty: 1
+  translations:
+    zh: conj. 比
+- word: thank
+  difficulty: 2
+  translations:
+    zh: v. 感谢，致谢，道谢 n. (复)感谢，谢意
+- word: thankful
+  difficulty: 3
+  translations:
+    zh: adj. 感谢的；感激的
+- word: that
+  difficulty: 1
+  translations:
+    zh: adj. & pron. 那，那个 conj. 引导宾语从句
+- word: theatre
+  difficulty: 3
+  translations:
+    zh: n. 剧场，戏院 (美 theater)
+- word: then
+  difficulty: 1
+  translations:
+    zh: adv. 当时，那时；然后，后来；那么(通常用于句首或句尾)
+- word: there
+  difficulty: 2
+  translations:
+    zh: adv. 在那里，往那里；(作引导词)表 “存在”
+- word: these
+  difficulty: 2
+  translations:
+    zh: adj. & pron. 这些
+- word: thick
+  difficulty: 2
+  translations:
+    zh: adj. 厚的，浓的
+- word: thin
+  difficulty: 1
+  translations:
+    zh: adj. 薄的；瘦的；细的
+- word: thing
+  difficulty: 2
+  translations:
+    zh: n. 东西；事情
+- word: think
+  difficulty: 2
+  translations:
+    zh: v. 想；思考；认为；考虑 (thought, thought)
+- word: thirsty
+  difficulty: 3
+  translations:
+    zh: adj. 渴
+- word: this
+  difficulty: 1
+  translations:
+    zh: adj. & pron. 这；这个
+- word: those
+  difficulty: 2
+  translations:
+    zh: adj. & pron. 那些
+- word: thought
+  difficulty: 3
+  translations:
+    zh: n. 思想，想法
+- word: through
+  difficulty: 3
+  translations:
+    zh: prep. 穿(通)过；从始至终
+- word: throughout
+  difficulty: 3
+  translations:
+    zh: prep. 遍及；贯穿
+- word: throw
+  difficulty: 2
+  translations:
+    zh: v. 投，掷，扔 (threw, thrown)
+- word: ticket
+  difficulty: 2
+  translations:
+    zh: n. 票；券
+- word: tidy
+  difficulty: 1
+  translations:
+    zh: adj. 整洁的，干净的
+- word: tie
+  difficulty: 1
+  translations:
+    zh: n. 领带，结 v. (用绳，线)系，拴
+- word: tiger
+  difficulty: 2
+  translations:
+    zh: n. 老虎
+- word: till
+  difficulty: 1
+  translations:
+    zh: conj. & prep. 直到，直到……为止
+- word: time
+  difficulty: 1
+  translations:
+    zh: n. 时间；时期；钟点；次，回
+- word: tip
+  difficulty: 1
+  translations:
+    zh: n. 尖端；提示；小费；小窍门，建议
+- word: tired
+  difficulty: 2
+  translations:
+    zh: adj. 疲劳的，累的
+- word: title
+  difficulty: 2
+  translations:
+    zh: n. 标题，题目
+- word: to
+  difficulty: 1
+  translations:
+    zh: prep. (表示接受动作的人或物)给……；对……，向……，到……
+- word: today
+  difficulty: 2
+  translations:
+    zh: adv. & n. 今天；现在，当前
+- word: together
+  difficulty: 3
+  translations:
+    zh: adv. 一起，共同
+- word: tomato
+  difficulty: 2
+  translations:
+    zh: n. 番茄，西红柿
+- word: tomorrow
+  difficulty: 3
+  translations:
+    zh: adv. & n. 明天
+- word: tonight
+  difficulty: 3
+  translations:
+    zh: adv. & n. 今晚，今夜
+- word: too
+  difficulty: 1
+  translations:
+    zh: adv. 也，还；又；太，过分；很，非常
+- word: tool
+  difficulty: 1
+  translations:
+    zh: n. 工具
+- word: tooth
+  difficulty: 2
+  translations:
+    zh: n. 牙齿 (复 teeth)
+- word: toothache
+  difficulty: 3
+  translations:
+    zh: n. 牙痛
+- word: top
+  difficulty: 1
+  translations:
+    zh: n. 顶部，(物体的)上面 adj. 最上面的；居首位的
+- word: topic
+  difficulty: 2
+  translations:
+    zh: n. 题目，话题
+- word: touch
+  difficulty: 2
+  translations:
+    zh: v. 触摸；接触；感动
+- word: tour
+  difficulty: 1
+  translations:
+    zh: n. 参观， 观光，旅行
+- word: tourist
+  difficulty: 3
+  translations:
+    zh: n. 游客，旅客，旅行者
+- word: toward
+  difficulty: 2
+  translations:
+    zh: prep. 向，朝，对于 (s)
+- word: tower
+  difficulty: 2
+  translations:
+    zh: n. 塔
+- word: town
+  difficulty: 1
+  translations:
+    zh: n. 城镇，城
+- word: toy
+  difficulty: 1
+  translations:
+    zh: n. 玩具
+- word: tradition
+  difficulty: 3
+  translations:
+    zh: n. 传统
+- word: traditional
+  difficulty: 3
+  translations:
+    zh: adj. 传统的
+- word: traffic
+  difficulty: 3
+  translations:
+    zh: n. 交通
+- word: train
+  difficulty: 2
+  translations:
+    zh: n. 火车 v. 培训，训练
+- word: translate
+  difficulty: 3
+  translations:
+    zh: v. 翻译
+- word: transport
+  difficulty: 3
+  translations:
+    zh: v. 运输，运送
+- word: travel
+  difficulty: 2
+  translations:
+    zh: n. & v. 旅行
+- word: tree
+  difficulty: 1
+  translations:
+    zh: n. 树
+- word: trick
+  difficulty: 2
+  translations:
+    zh: n. 恶作剧；诡计，花招
+- word: trip
+  difficulty: 1
+  translations:
+    zh: n. 旅行，旅程
+- word: trouble
+  difficulty: 3
+  translations:
+    zh: n. 问题；烦恼；麻烦；困难 v. 使苦恼；使麻烦
+- word: trousers
+  difficulty: 3
+  translations:
+    zh: n. 裤子，长裤
+- word: 'true'
+  difficulty: 1
+  translations:
+    zh: adj. 真的，真实的
+- word: truck
+  difficulty: 2
+  translations:
+    zh: n. 卡车；货车
+- word: trust
+  difficulty: 2
+  translations:
+    zh: n. & v. 信任，相信
+- word: truth
+  difficulty: 2
+  translations:
+    zh: n. 真理；真相，实际情况
+- word: try
+  difficulty: 1
+  translations:
+    zh: v. 试；试图；努力 n. 试；努力
+- word: turkey
+  difficulty: 2
+  translations:
+    zh: n. 火鸡
+- word: turn
+  difficulty: 1
+  translations:
+    zh: v. 旋转；翻转；转弯；转变；变得 n. (轮流的)顺序
+- word: twice
+  difficulty: 2
+  translations:
+    zh: adv. 两次；两倍
+- word: twin
+  difficulty: 1
+  translations:
+    zh: n. 双胞胎之一
+- word: type
+  difficulty: 1
+  translations:
+    zh: n. 类型 v. 打字
+- word: umbrella
+  difficulty: 3
+  translations:
+    zh: n. 伞
+- word: uncle
+  difficulty: 2
+  translations:
+    zh: n. 叔；伯；舅；姑夫；姨父
+- word: under
+  difficulty: 2
+  translations:
+    zh: adv. & prep. 在……下面，向……下面
+- word: underground
+  difficulty: 3
+  translations:
+    zh: adj. 地下的 n. (美 subway) 地铁
+- word: underlined
+  difficulty: 3
+  translations:
+    zh: adj. 带下划线的
+- word: understand
+  difficulty: 3
+  translations:
+    zh: v. 明白，懂得；理解 (understood, understood)
+- word: unfair
+  difficulty: 2
+  translations:
+    zh: adj. 不公正的，不公平的；违反规则或准则的
+- word: unforgettable
+  difficulty: 3
+  translations:
+    zh: adj. 难忘的
+- word: unfortunately
+  difficulty: 3
+  translations:
+    zh: adv. 不幸地，遗憾地
+- word: unhappy
+  difficulty: 3
+  translations:
+    zh: adj. 不开心的，不幸福的，难过的
+- word: unhealthy
+  difficulty: 3
+  translations:
+    zh: adj. 不健康的
+- word: uniform
+  difficulty: 3
+  translations:
+    zh: n. 制服
+- word: unit
+  difficulty: 1
+  translations:
+    zh: n. 单元；单位；部件
+- word: united
+  difficulty: 2
+  translations:
+    zh: adj. 联合的；统一的
+- word: university
+  difficulty: 3
+  translations:
+    zh: n. 大学
+- word: unless
+  difficulty: 2
+  translations:
+    zh: conj. 如果不，除非
+- word: until
+  difficulty: 2
+  translations:
+    zh: prep. & conj. 直到……为止
+- word: unusual
+  difficulty: 3
+  translations:
+    zh: adj. 不寻常的
+- word: up
+  difficulty: 1
+  translations:
+    zh: adv. & prep. 向上；在上方；起来
+- word: upset
+  difficulty: 2
+  translations:
+    zh: adj. 心烦的，难过的
+- word: upstairs
+  difficulty: 3
+  translations:
+    zh: adv. 在楼上；到楼上
+- word: use
+  difficulty: 1
+  translations:
+    zh: v. & n. 利用；使用；应用
+- word: useful
+  difficulty: 2
+  translations:
+    zh: adj. 有用的；有益的
+- word: useless
+  difficulty: 3
+  translations:
+    zh: adj. 无用的，废旧的
+- word: usual
+  difficulty: 2
+  translations:
+    zh: adj. 通常的，平常的
+- word: usually
+  difficulty: 3
+  translations:
+    zh: adv. 通常；经常
+- word: value
+  difficulty: 2
+  translations:
+    zh: n. 价值；价格；价值观
+- word: variety
+  difficulty: 3
+  translations:
+    zh: n. 种种，种类
+- word: various
+  difficulty: 3
+  translations:
+    zh: adj. 各种各样的，不同的
+- word: vegetable
+  difficulty: 3
+  translations:
+    zh: n. 蔬菜
+- word: very
+  difficulty: 1
+  translations:
+    zh: adv. 很，非常
+- word: victory
+  difficulty: 3
+  translations:
+    zh: n. 胜利
+- word: video
+  difficulty: 2
+  translations:
+    zh: n. 录像；视频
+- word: view
+  difficulty: 1
+  translations:
+    zh: n. 看法，见解；风景，景色；视野
+- word: village
+  difficulty: 3
+  translations:
+    zh: n. 村庄，乡村
+- word: violin
+  difficulty: 2
+  translations:
+    zh: n. 小提琴
+- word: visit
+  difficulty: 2
+  translations:
+    zh: n. & v. 参观；访问；拜访
+- word: visitor
+  difficulty: 3
+  translations:
+    zh: n. 参观者；访问者
+- word: voice
+  difficulty: 2
+  translations:
+    zh: n. 嗓音
+- word: volleyball
+  difficulty: 3
+  translations:
+    zh: n. 排球
+- word: volunteer
+  difficulty: 3
+  translations:
+    zh: n. 志愿者 v. 自愿(做)；自愿提供
+- word: wait
+  difficulty: 1
+  translations:
+    zh: v. 等，等候
+- word: waiter
+  difficulty: 2
+  translations:
+    zh: n. 侍者，服务员
+- word: waitress
+  difficulty: 3
+  translations:
+    zh: n. 女侍者；女服务员
+- word: wake
+  difficulty: 1
+  translations:
+    zh: v. 醒来，唤醒 (woke, woken)
+- word: walk
+  difficulty: 1
+  translations:
+    zh: n. & v. 步行；散步
+- word: wall
+  difficulty: 1
+  translations:
+    zh: n. 墙
+- word: want
+  difficulty: 1
+  translations:
+    zh: v. 要，想要；需要
+- word: war
+  difficulty: 1
+  translations:
+    zh: n. 战争
+- word: warm
+  difficulty: 1
+  translations:
+    zh: adj. 暖和的；热情的
+- word: warn
+  difficulty: 1
+  translations:
+    zh: v. 警告；告诫
+- word: wash
+  difficulty: 1
+  translations:
+    zh: v. 洗涤；洗
+- word: waste
+  difficulty: 2
+  translations:
+    zh: v. 浪费 n. 浪费；废物；垃圾
+- word: watch
+  difficulty: 2
+  translations:
+    zh: n. 手表，表 v. 观看，注视；当心
+- word: water
+  difficulty: 2
+  translations:
+    zh: n. 水 v. 浇水
+- word: wave
+  difficulty: 1
+  translations:
+    zh: n. 波，波浪 v. 挥手，招手；挥动
+- word: way
+  difficulty: 1
+  translations:
+    zh: n. 路，路线；路途；方式，手段
+- word: weak
+  difficulty: 1
+  translations:
+    zh: adj. 弱的，差的，淡的
+- word: wealth
+  difficulty: 2
+  translations:
+    zh: n. 财产，财富
+- word: wear
+  difficulty: 1
+  translations:
+    zh: v. 穿；戴 (wore, worn)
+- word: weather
+  difficulty: 3
+  translations:
+    zh: n. 天气
+- word: web
+  difficulty: 1
+  translations:
+    zh: n. 网，网状物
+- word: website
+  difficulty: 3
+  translations:
+    zh: n. 网站
+- word: week
+  difficulty: 1
+  translations:
+    zh: n. 星期
+- word: weekday
+  difficulty: 3
+  translations:
+    zh: n. 工作日
+- word: weekend
+  difficulty: 3
+  translations:
+    zh: n. 周末
+- word: weigh
+  difficulty: 2
+  translations:
+    zh: v. 称……的重量；重
+- word: weight
+  difficulty: 2
+  translations:
+    zh: n. 重量
+- word: welcome
+  difficulty: 3
+  translations:
+    zh: n. 欢迎 adj. 受欢迎的 v. 欢迎 int. 欢迎
+- word: well
+  difficulty: 1
+  translations:
+    zh: adj. 健康的 (比较级 better，最高级 best) adv. 好地，令人满意地；完全地 n. 井 int. (表示惊讶、同意等)好吧；那么
+- word: west
+  difficulty: 1
+  translations:
+    zh: n. 西部；西方 adj. 西方的；向西的
+- word: western
+  difficulty: 3
+  translations:
+    zh: adj. 西方的
+- word: wet
+  difficulty: 1
+  translations:
+    zh: adj. 湿的，潮的；多雨的
+- word: what
+  difficulty: 1
+  translations:
+    zh: pron. (表示疑问)什么；(表示建议)怎么样 adv. (表示感叹)多么；(表示疑问)什么 conj. 引导宾语从句
+- word: when
+  difficulty: 1
+  translations:
+    zh: conj. & adv. 什么时候；当……的时候
+- word: where
+  difficulty: 2
+  translations:
+    zh: adv. 在哪里
+- word: whether
+  difficulty: 3
+  translations:
+    zh: conj. 是否
+- word: which
+  difficulty: 2
+  translations:
+    zh: adj. & pron. 那(哪)一个(些)
+- word: while
+  difficulty: 2
+  translations:
+    zh: conj. 在……的时候，正当……时 n. 一会儿
+- word: white
+  difficulty: 2
+  translations:
+    zh: adj. 白色的 n. 白色
+- word: who
+  difficulty: 1
+  translations:
+    zh: pron. 谁
+- word: whole
+  difficulty: 2
+  translations:
+    zh: adj. 整个的
+- word: whom
+  difficulty: 1
+  translations:
+    zh: pron. 谁(who 的宾格)
+- word: whose
+  difficulty: 2
+  translations:
+    zh: pron. 谁的
+- word: why
+  difficulty: 1
+  translations:
+    zh: adv. 为什么
+- word: wide
+  difficulty: 1
+  translations:
+    zh: adj. 宽的；广泛的
+- word: widely
+  difficulty: 2
+  translations:
+    zh: adv. 宽阔地；广泛地
+- word: widen
+  difficulty: 2
+  translations:
+    zh: v. 拓宽
+- word: wife
+  difficulty: 1
+  translations:
+    zh: n. 妻子
+- word: wild
+  difficulty: 1
+  translations:
+    zh: adj. 野生的；荒凉的
+- word: will
+  difficulty: 1
+  translations:
+    zh: aux. v. 将，会；愿意；(表示提问)是否愿意；……好吗 n. 意志
+- word: win
+  difficulty: 1
+  translations:
+    zh: v. 获胜；赢得 (won, won)
+- word: wind
+  difficulty: 1
+  translations:
+    zh: n. 风
+- word: window
+  difficulty: 2
+  translations:
+    zh: n. 窗户；视窗
+- word: windy
+  difficulty: 2
+  translations:
+    zh: adj. 有风的，起风的
+- word: wine
+  difficulty: 1
+  translations:
+    zh: n. 酒；葡萄酒
+- word: wing
+  difficulty: 1
+  translations:
+    zh: n. 机翼；翅膀
+- word: winner
+  difficulty: 2
+  translations:
+    zh: n. 获胜者
+- word: winter
+  difficulty: 2
+  translations:
+    zh: n. 冬天，冬季
+- word: wisdom
+  difficulty: 2
+  translations:
+    zh: n. 智慧
+- word: wise
+  difficulty: 1
+  translations:
+    zh: adj. 聪明的，明智的
+- word: wish
+  difficulty: 1
+  translations:
+    zh: n. 愿望，祝愿 v. 希望，想要；祝愿
+- word: with
+  difficulty: 1
+  translations:
+    zh: prep. 与……一道；跟……一起；带有，具有；关于；以；和；用；有
+- word: within
+  difficulty: 2
+  translations:
+    zh: prep. 在……范围内
+- word: without
+  difficulty: 3
+  translations:
+    zh: prep. 没有
+- word: wolf
+  difficulty: 1
+  translations:
+    zh: n. 狼
+- word: woman
+  difficulty: 2
+  translations:
+    zh: n. 妇女，女人 (复 women)
+- word: wonder
+  difficulty: 2
+  translations:
+    zh: v. 对……疑惑；想知道 n. 奇迹，奇观
+- word: wonderful
+  difficulty: 3
+  translations:
+    zh: adj. 美妙的，精彩的；太好了
+- word: wood
+  difficulty: 1
+  translations:
+    zh: n. 木头，木材；(复)树林
+- word: wooden
+  difficulty: 2
+  translations:
+    zh: adj. 木质的
+- word: word
+  difficulty: 1
+  translations:
+    zh: n. 词，单词；话
+- word: work
+  difficulty: 1
+  translations:
+    zh: v. 工作；(机器等)运转，活动 n. 工作，劳动；作品
+- word: worker
+  difficulty: 2
+  translations:
+    zh: n. 工作者；工人
+- word: world
+  difficulty: 2
+  translations:
+    zh: n. 世界
+- word: worry
+  difficulty: 2
+  translations:
+    zh: v. 担心；烦恼 n. 烦恼，担忧
+- word: worth
+  difficulty: 2
+  translations:
+    zh: adj. 有……的价值；值得……的
+- word: would
+  difficulty: 2
+  translations:
+    zh: aux.      v. 愿意(will 的过去式)
+- word: wound
+  difficulty: 2
+  translations:
+    zh: n. 创伤，伤口
+- word: wounded
+  difficulty: 3
+  translations:
+    zh: adj. 受伤的
+- word: write
+  difficulty: 2
+  translations:
+    zh: v. 写；写作；写信 (wrote, written)
+- word: writer
+  difficulty: 2
+  translations:
+    zh: n. 作家
+- word: wrong
+  difficulty: 2
+  translations:
+    zh: adj. 错误的；不正常的；有病的
+- word: year
+  difficulty: 1
+  translations:
+    zh: n. 年
+- word: yellow
+  difficulty: 2
+  translations:
+    zh: adj. 黄色的 n. 黄色
+- word: yesterday
+  difficulty: 3
+  translations:
+    zh: n. & adv. 昨天
+- word: yet
+  difficulty: 1
+  translations:
+    zh: adv. 尚，还，仍然
+- word: yogurt
+  difficulty: 2
+  translations:
+    zh: n. 酸奶
+- word: young
+  difficulty: 2
+  translations:
+    zh: adj. 年轻的
+- word: zero
+  difficulty: 1
+  translations:
+    zh: n. & num. 零；零度；零点
+- word: zoo
+  difficulty: 1
+  translations:
+    zh: n. 动物园
